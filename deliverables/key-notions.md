@@ -90,3 +90,17 @@
   - <u>**Source Dataset(s)**</u>: [MCP-Atlas](https://huggingface.co/datasets/ScaleAI/MCP-Atlas), [Fast-MCP](https://fastmcp.wiki/en/v2/servers/tools)
 
 ---
+
+- **Goal**
+  - <u>**Rationale**</u>: The intent of a tool or function.
+  - <u>**Connected Pattern**</u>: None
+  - <u>**Source Dataset(s)**</u>: [MCP-Atlas](https://huggingface.co/datasets/ScaleAI/MCP-Atlas), [BFCL](https://github.com/ShishirPatil/gorilla/tree/main/berkeley-function-call-leaderboard/bfcl_eval/data)
+
+---
+
+- **State Transition**
+  - <u>**Rationale**</u>: Represents a change in state caused by a tool or function.
+  - <u>**Connected Pattern**</u>: [MODL: state-transition](https://github.com/kastle-lab/modular-ontology-design-library/blob/master/modl/state-transition/state-transition-pattern.pdf)
+  - <u>**Source Dataset(s)**</u>: [MCP-Atlas](https://huggingface.co/datasets/ScaleAI/MCP-Atlas), [BFCL](https://github.com/ShishirPatil/gorilla/tree/main/berkeley-function-call-leaderboard/bfcl_eval/data)
+
+---
