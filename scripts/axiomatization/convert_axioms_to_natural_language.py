@@ -481,10 +481,10 @@ if __name__ == "__main__":
             "Input SubClassOf Parameter",
             "Output SubClassOf Parameter",
             "Inout SubClassOf Parameter",
-            "Retrieval SubClassOf ToolGoal",
+            "Retrieval SubClassOf Goal",
             "Search SubClassOf Retrieval",
             "Acquisition SubClassOf Retrieval",
-            "Analysis subClassOf ToolGoal",
+            "Analysis subClassOf Goal",
             "Filtering SubClassOf Analysis",
             "Sorting SubClassOf Analysis",
             "Rank SubClassOf Sorting",
@@ -494,7 +494,7 @@ if __name__ == "__main__":
             "Examination SubClassOf Analysis",
             "Verification SubClassOf Examination",
             "Comparison SubClassOf Examination",
-            "Transformation SubClassOf ToolGoal",
+            "Transformation SubClassOf Goal",
             "Calculation SubClassOf Transformation",
             "Conversion SubClassOf Transformation",
             "Value SubClassOf Conversion",
@@ -505,10 +505,10 @@ if __name__ == "__main__":
             "Removal SubClassOf Update",
             "Deletion SubClassOf Removal",
             "Clearing SubClassOf Removal",
-            "Generation SubClassOf ToolGoal",
-            "Execution SubClassOf ToolGoal",
-            "Inaction SubClassOf ToolGoal",
-            "Simulation SubClassOf ToolGoal"
+            "Generation SubClassOf Goal",
+            "Execution SubClassOf Goal",
+            "Inaction SubClassOf Goal",
+            "Simulation SubClassOf Goal"
         ]
 
         dis = [
@@ -525,7 +525,10 @@ if __name__ == "__main__":
             "Parameter hasRequirementStatus RequirementStatus",
             "Element hasMetadata Metadata",
             "Tool hasFailureMode FailureMode",
-            "Tool hasGoal ToolGoal"
+            "Tool hasGoal Goal",
+            "Tool triggers StateTransition",
+            "Goal involves StateTransition",
+            "Goal isDefinedAs Definition"
         ]
 
         gd = [
@@ -539,7 +542,10 @@ if __name__ == "__main__":
             "Parameter hasRequirementStatus RequirementStatus",
             "Tool hasFailureMode FailureMode",
             "FailureMode hasContingencyPlan xsd:string",
-            "Tool hasGoal ToolGoal"
+            "Tool hasGoal Goal",
+            "Tool triggers StateTransition",
+            "Goal involves StateTransition",
+            "Goal isDefinedAs Definition"
         ]
 
         sd = [
@@ -553,7 +559,7 @@ if __name__ == "__main__":
             "Metadata hasDescription xsd:string",
             "Metadata hasTag xsd:string",
             "Metadata hasName xsd:string",
-            "Location asString xsd:string",
+            "Location locationAsString xsd:string",
             "Location hasURI xsd:anyURI",
             "Location hasIP xsd:anyURI",
             "Location hasFilePath xsd:string",
@@ -569,7 +575,11 @@ if __name__ == "__main__":
             "Element hasMetadata Metadata",
             "Tool hasFailureMode FailureMode",
             "FailureMode hasContingencyPlan xsd:string",
-            "Tool hasGoal ToolGoal"
+            "Tool hasGoal Goal",
+            "Tool triggers StateTransition",
+            "Goal involves StateTransition",
+            "Goal isDefinedAs Definition",
+            "Definition definitionAsString xsd:string"
         ]
 
         sr = [
@@ -589,7 +599,9 @@ if __name__ == "__main__":
             "Element hasMetadata Metadata",
             "Tool hasFailureMode FailureMode",
             "FailureMode hasContingencyPlan xsd:string",
-            "Tool hasGoal ToolGoal"
+            "Tool hasGoal Goal",
+            "Goal isDefinedAs Definition",
+            "Definition definitionAsString xsd:string"
         ]
 
         iex = [
@@ -598,6 +610,10 @@ if __name__ == "__main__":
             "Tool hasParameter Parameter",
             "Parameter hasRequirementStatus RequirementStatus",
             "Tool hasFailureMode FailureMode",
+            "Tool hasGoal Goal",
+            "Tool triggers StateTransition",
+            "Goal involves StateTransition",
+            "Goal isDefinedAs Definition"
         ]
 
         fun = [
@@ -618,7 +634,7 @@ if __name__ == "__main__":
             "Metadata hasLocation Location",
             "Metadata hasDescription xsd:string",
             "Metadata hasName xsd:string",
-            "Location asString xsd:string",
+            "Location locationAsString xsd:string",
             "Location hasURI xsd:anyURI",
             "Location hasIP xsd:anyURI",
             "Location hasFilePath xsd:string",
@@ -629,7 +645,9 @@ if __name__ == "__main__":
             "Parameter hasRequirementStatus RequirementStatus",
             "Element hasMetadata Metadata",
             "FailureMode hasContingencyPlan xsd:string",
-            "Tool hasGoal ToolGoal"
+            "Tool hasGoal Goal",
+            "Goal isDefinedAs Definition",
+            "Definition definitionAsString xsd:string"
         ]
 
         ifun = [
@@ -649,7 +667,8 @@ if __name__ == "__main__":
 
         iqsf = [
             "Server hasTool Tool",
-            "Tool hasParameter Parameter"
+            "Tool hasParameter Parameter",
+            "Goal isDefinedAs Definition"
         ]
 
         st = [

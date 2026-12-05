@@ -135,16 +135,51 @@ global range: `owl:Thing SubClassOf hasFailureMode only FailureMode`
 
 inverse existential: `FailureMode SubClassOf inverse hasFailureMode some Tool`
 
-# Tool hasGoal ToolGoal
-disjoint: `Tool DisjointWith ToolGoal`
+# Tool hasGoal Goal
+disjoint: `Tool DisjointWith Goal`
 
-existential: `Tool SubClassOf hasGoal some ToolGoal`
+existential: `Tool SubClassOf hasGoal some Goal`
 
 global domain: `hasGoal some owl:Thing SubClassOf Tool`
 
-global range: `owl:Thing SubClassOf hasGoal only ToolGoal`
+global range: `owl:Thing SubClassOf hasGoal only Goal`
 
-qualified scoped functionality: `Tool SubClassOf hasGoal max 1 ToolGoal`
+inverse existential: `Goal SubClassOf inverse hasGoal some Tool`
+
+qualified scoped functionality: `Tool SubClassOf hasGoal max 1 Goal`
+
+# Tool triggers StateTransition
+disjoint: `Tool DisjointWith StateTransition`
+
+global domain: `triggers some owl:Thing SubClassOf Tool`
+
+global range: `owl:Thing SubClassOf triggers only StateTransition`
+
+inverse existential: `StateTransition SubClassOf inverse triggers some Tool`
+
+# Goal involves StateTransition
+disjoint: `Goal DisjointWith StateTransition`
+
+global domain: `involves some owl:Thing SubClassOf Goal`
+
+global range: `owl:Thing SubClassOf involves only StateTransition`
+
+inverse existential: `StateTransition SubClassOf inverse involves some Goal`
+
+# Goal isDefinedAs Definition
+disjoint: `Goal DisjointWith Definition`
+
+existential: `Goal SubClassOf isDefinedAs some Definition`
+
+global domain: `isDefinedAs some owl:Thing SubClassOf Goal`
+
+global range: `owl:Thing SubClassOf isDefinedAs only Definition`
+
+inverse existential: `Definition SubClassOf inverse isDefinedAs some Goal`
+
+inverse qualified scoped functionality: `Definition SubClassOf inverse isDefinedAs max 1 Goal`
+
+qualified scoped functionality: `Goal SubClassOf isDefinedAs max 1 Definition`
 
 # Metadata hasName xsd:string
 existential: `Metadata SubClassOf hasName some xsd:string`
@@ -164,6 +199,13 @@ global range: `owl:Thing SubClassOf hasContingencyPlan only xsd:string`
 
 qualified scoped functionality: `FailureMode SubClassOf hasContingencyPlan max 1 xsd:string`
 
+# Definition definitionAsString xsd:string
+existential: `Definition SubClassOf definitionAsString some xsd:string`
+
+global range: `owl:Thing SubClassOf definitionAsString only xsd:string`
+
+qualified scoped functionality: `Definition SubClassOf definitionAsString max 1 xsd:string`
+
 # Metadata hasDescription xsd:string
 global domain: `hasDescription some owl:Thing SubClassOf Metadata`
 
@@ -176,10 +218,10 @@ global domain: `hasTag some owl:Thing SubClassOf Metadata`
 
 global range: `owl:Thing SubClassOf hasTag only xsd:string`
 
-# Location asString xsd:string
-global range: `owl:Thing SubClassOf asString only xsd:string`
+# Location locationAsString xsd:string
+global range: `owl:Thing SubClassOf locationAsString only xsd:string`
 
-qualified scoped functionality: `Location SubClassOf asString max 1 xsd:string`
+qualified scoped functionality: `Location SubClassOf locationAsString max 1 xsd:string`
 
 # Location hasURI xsd:anyURI
 global range: `owl:Thing SubClassOf hasURI only xsd:anyURI`
@@ -208,8 +250,8 @@ subclass: `Output SubClassOf Parameter`
 # Inout SubClassOf Parameter
 subclass: `Inout SubClassOf Parameter`
 
-# Retrieval SubClassOf ToolGoal
-subclass: `Retrieval SubClassOf ToolGoal`
+# Retrieval SubClassOf Goal
+subclass: `Retrieval SubClassOf Goal`
 
 # Search SubClassOf Retrieval
 subclass: `Search SubClassOf Retrieval`
@@ -217,8 +259,8 @@ subclass: `Search SubClassOf Retrieval`
 # Acquisition SubClassOf Retrieval
 subclass: `Acquisition SubClassOf Retrieval`
 
-# Analysis subClassOf ToolGoal
-subclass: `Analysis SubClassOf ToolGoal`
+# Analysis subClassOf Goal
+subclass: `Analysis SubClassOf Goal`
 
 # Filtering SubClassOf Analysis
 subclass: `Filtering SubClassOf Analysis`
@@ -247,8 +289,8 @@ subclass: `Verification SubClassOf Examination`
 # Comparison SubClassOf Examination
 subclass: `Comparison SubClassOf Examination`
 
-# Transformation SubClassOf ToolGoal
-subclass: `Transformation SubClassOf ToolGoal`
+# Transformation SubClassOf Goal
+subclass: `Transformation SubClassOf Goal`
 
 # Calculation SubClassOf Transformation
 subclass: `Calculation SubClassOf Transformation`
@@ -280,15 +322,15 @@ subclass: `Deletion SubClassOf Removal`
 # Clearing SubClassOf Removal
 subclass: `Clearing SubClassOf Removal`
 
-# Generation SubClassOf ToolGoal
-subclass: `Generation SubClassOf ToolGoal`
+# Generation SubClassOf Goal
+subclass: `Generation SubClassOf Goal`
 
-# Execution SubClassOf ToolGoal
-subclass: `Execution SubClassOf ToolGoal`
+# Execution SubClassOf Goal
+subclass: `Execution SubClassOf Goal`
 
-# Inaction SubClassOf ToolGoal
-subclass: `Inaction SubClassOf ToolGoal`
+# Inaction SubClassOf Goal
+subclass: `Inaction SubClassOf Goal`
 
-# Simulation SubClassOf ToolGoal
-subclass: `Simulation SubClassOf ToolGoal`
+# Simulation SubClassOf Goal
+subclass: `Simulation SubClassOf Goal`
 
