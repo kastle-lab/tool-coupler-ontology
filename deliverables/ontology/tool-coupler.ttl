@@ -1,99 +1,153 @@
-@prefix : <https://kastle-lab.github.io/tool-coupler/> .
+@prefix : <https://kastle-lab.github.io/tool-coupler/lod/ontology#> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix xml: <http://www.w3.org/XML/1998/namespace> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@base <https://kastle-lab.github.io/tool-coupler/> .
+@base <https://kastle-lab.github.io/tool-coupler/lod/ontology#> .
 
-<https://kastle-lab.github.io/tool-coupler> rdf:type owl:Ontology .
+<https://kastle-lab.github.io/tool-coupler/lod/ontology> rdf:type owl:Ontology ;
+                                                          <http://purl.org/dc/elements/1.1/creator> """Michael McCain,
+Anmol Saini""" ;
+                                                          <http://purl.org/dc/elements/1.1/description> "Tool-Coupler is an ontology for describing the relationships between MCP servers or APIs, their tools, tool parameters, resources, metadata, and tool related failure modes. The repository contains the ontology, ontology design documentation, schema visualizations, source data, and scripts used to prep data and materialize the knowledge graph."@en ;
+                                                          <http://purl.org/dc/elements/1.1/title> "Tool-Coupler"@en ;
+                                                          <http://purl.org/dc/terms/contributor> """Alexis Ellis,
+Stacie Severyn,
+Cogan Shimizu""" ;
+                                                          <http://purl.org/dc/terms/created> "2026-04-21" ;
+                                                          <http://purl.org/dc/terms/license> "https://creativecommons.org/licenses/by/4.0/"@en ;
+                                                          owl:versionInfo "1.0.0" .
+
+#################################################################
+#    Annotation properties
+#################################################################
+
+###  http://ontologydesignpatterns.org/opla-sd#entityPosition
+<http://ontologydesignpatterns.org/opla-sd#entityPosition> rdf:type owl:AnnotationProperty .
+
+
+###  http://ontologydesignpatterns.org/opla-sd#entityPositionX
+<http://ontologydesignpatterns.org/opla-sd#entityPositionX> rdf:type owl:AnnotationProperty .
+
+
+###  http://ontologydesignpatterns.org/opla-sd#entityPositionY
+<http://ontologydesignpatterns.org/opla-sd#entityPositionY> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/elements/1.1/creator
+<http://purl.org/dc/elements/1.1/creator> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/elements/1.1/description
+<http://purl.org/dc/elements/1.1/description> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/elements/1.1/title
+<http://purl.org/dc/elements/1.1/title> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/bibliographicCitation
+<http://purl.org/dc/terms/bibliographicCitation> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/contributor
+<http://purl.org/dc/terms/contributor> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/created
+<http://purl.org/dc/terms/created> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/license
+<http://purl.org/dc/terms/license> rdf:type owl:AnnotationProperty .
+
 
 #################################################################
 #    Object Properties
 #################################################################
 
-###  https://kastle-lab.github.io/tool-coupler/containsElement
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#containsElement
 :containsElement rdf:type owl:ObjectProperty ;
                  rdfs:range :Element .
 
 
-###  https://kastle-lab.github.io/tool-coupler/hasFailureMode
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#hasFailureMode
 :hasFailureMode rdf:type owl:ObjectProperty ;
                 rdfs:domain :Tool ;
                 rdfs:range :FailureMode .
 
 
-###  https://kastle-lab.github.io/tool-coupler/hasFormat
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#hasFormat
 :hasFormat rdf:type owl:ObjectProperty ;
            rdfs:domain :Metadata ;
            rdfs:range :Format .
 
 
-###  https://kastle-lab.github.io/tool-coupler/hasGoal
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#hasGoal
 :hasGoal rdf:type owl:ObjectProperty ;
          rdfs:domain :Tool ;
          rdfs:range :Goal .
 
 
-###  https://kastle-lab.github.io/tool-coupler/hasLocation
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#hasLocation
 :hasLocation rdf:type owl:ObjectProperty ;
              rdfs:domain :Metadata ;
              rdfs:range :Location .
 
 
-###  https://kastle-lab.github.io/tool-coupler/hasMetadata
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#hasMetadata
 :hasMetadata rdf:type owl:ObjectProperty ;
              rdfs:range :Metadata .
 
 
-###  https://kastle-lab.github.io/tool-coupler/hasParameter
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#hasParameter
 :hasParameter rdf:type owl:ObjectProperty ;
               rdfs:domain :Tool ;
               rdfs:range :Parameter .
 
 
-###  https://kastle-lab.github.io/tool-coupler/hasRequirementStatus
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#hasRequirementStatus
 :hasRequirementStatus rdf:type owl:ObjectProperty ;
                       rdfs:domain :Parameter ;
                       rdfs:range :RequirementStatus .
 
 
-###  https://kastle-lab.github.io/tool-coupler/hasResource
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#hasResource
 :hasResource rdf:type owl:ObjectProperty ;
              rdfs:domain :Server ;
              rdfs:range :Resource .
 
 
-###  https://kastle-lab.github.io/tool-coupler/hasTool
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#hasTool
 :hasTool rdf:type owl:ObjectProperty ;
          rdfs:domain :Server ;
          rdfs:range :Tool .
 
 
-###  https://kastle-lab.github.io/tool-coupler/involves
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#involves
 :involves rdf:type owl:ObjectProperty ;
           rdfs:domain :Goal ;
           rdfs:range :StateTransition .
 
 
-###  https://kastle-lab.github.io/tool-coupler/isDefinedAs
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#isDefinedAs
 :isDefinedAs rdf:type owl:ObjectProperty ;
              rdfs:domain :Goal ;
              rdfs:range :Definition .
 
 
-###  https://kastle-lab.github.io/tool-coupler/isOfDataType
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#isOfDataType
 :isOfDataType rdf:type owl:ObjectProperty ;
               rdfs:range :DataType .
 
 
-###  https://kastle-lab.github.io/tool-coupler/isOfResourceClass
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#isOfResourceClass
 :isOfResourceClass rdf:type owl:ObjectProperty ;
                    rdfs:domain :Resource ;
                    rdfs:range :ResourceClass .
 
 
-###  https://kastle-lab.github.io/tool-coupler/triggers
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#triggers
 :triggers rdf:type owl:ObjectProperty ;
           rdfs:domain :Tool ;
           rdfs:range :StateTransition .
@@ -103,59 +157,59 @@
 #    Data properties
 #################################################################
 
-###  https://kastle-lab.github.io/tool-coupler/definitionAsString
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#definitionAsString
 :definitionAsString rdf:type owl:DatatypeProperty ;
                     rdfs:domain :Definition ;
                     rdfs:range xsd:string .
 
 
-###  https://kastle-lab.github.io/tool-coupler/hasContingencyPlan
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#hasContingencyPlan
 :hasContingencyPlan rdf:type owl:DatatypeProperty ;
                     rdfs:range xsd:string .
 
 
-###  https://kastle-lab.github.io/tool-coupler/hasDescription
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#hasDescription
 :hasDescription rdf:type owl:DatatypeProperty ;
                 rdfs:domain :Metadata ;
                 rdfs:range xsd:string .
 
 
-###  https://kastle-lab.github.io/tool-coupler/hasFilePath
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#hasFilePath
 :hasFilePath rdf:type owl:DatatypeProperty ;
              rdfs:domain :Location ;
              rdfs:range rdfs:Literal .
 
 
-###  https://kastle-lab.github.io/tool-coupler/hasIP
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#hasIP
 :hasIP rdf:type owl:DatatypeProperty ;
        rdfs:domain :Location ;
        rdfs:range rdfs:Literal .
 
 
-###  https://kastle-lab.github.io/tool-coupler/hasName
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#hasName
 :hasName rdf:type owl:DatatypeProperty ;
          rdfs:domain :Metadata ;
          rdfs:range xsd:string .
 
 
-###  https://kastle-lab.github.io/tool-coupler/hasTag
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#hasTag
 :hasTag rdf:type owl:DatatypeProperty ;
         rdfs:domain :Metadata ;
         rdfs:range xsd:string .
 
 
-###  https://kastle-lab.github.io/tool-coupler/hasURI
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#hasURI
 :hasURI rdf:type owl:DatatypeProperty ;
         rdfs:domain :Location ;
         rdfs:range rdfs:Literal .
 
 
-###  https://kastle-lab.github.io/tool-coupler/isRecoverable
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#isRecoverable
 :isRecoverable rdf:type owl:DatatypeProperty ;
                rdfs:range xsd:boolean .
 
 
-###  https://kastle-lab.github.io/tool-coupler/locationAsString
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#locationAsString
 :locationAsString rdf:type owl:DatatypeProperty ;
                   rdfs:domain :Location ;
                   rdfs:range xsd:string .
@@ -252,58 +306,58 @@ owl:Thing rdfs:subClassOf [ rdf:type owl:Restriction ;
                           ] .
 
 
-###  https://kastle-lab.github.io/tool-coupler/Acquisition
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#Acquisition
 :Acquisition rdf:type owl:Class ;
              rdfs:subClassOf :Retrieval .
 
 
-###  https://kastle-lab.github.io/tool-coupler/Addition
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#Addition
 :Addition rdf:type owl:Class ;
           rdfs:subClassOf :Update .
 
 
-###  https://kastle-lab.github.io/tool-coupler/Alphabetic
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#Alphabetic
 :Alphabetic rdf:type owl:Class ;
             rdfs:subClassOf :Sorting .
 
 
-###  https://kastle-lab.github.io/tool-coupler/Alphanumeric
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#Alphanumeric
 :Alphanumeric rdf:type owl:Class ;
               rdfs:subClassOf :Sorting .
 
 
-###  https://kastle-lab.github.io/tool-coupler/Analysis
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#Analysis
 :Analysis rdf:type owl:Class ;
           rdfs:subClassOf :Goal .
 
 
-###  https://kastle-lab.github.io/tool-coupler/Calculation
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#Calculation
 :Calculation rdf:type owl:Class ;
              rdfs:subClassOf :Transformation .
 
 
-###  https://kastle-lab.github.io/tool-coupler/Clearing
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#Clearing
 :Clearing rdf:type owl:Class ;
           rdfs:subClassOf :Removal .
 
 
-###  https://kastle-lab.github.io/tool-coupler/Comparison
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#Comparison
 :Comparison rdf:type owl:Class ;
             rdfs:subClassOf :Examination .
 
 
-###  https://kastle-lab.github.io/tool-coupler/Conversion
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#Conversion
 :Conversion rdf:type owl:Class ;
             rdfs:subClassOf :Transformation .
 
 
-###  https://kastle-lab.github.io/tool-coupler/DataType
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#DataType
 :DataType rdf:type owl:Class ;
           owl:disjointWith :Element ,
                            :Parameter .
 
 
-###  https://kastle-lab.github.io/tool-coupler/Definition
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#Definition
 :Definition rdf:type owl:Class ;
             rdfs:subClassOf [ rdf:type owl:Restriction ;
                               owl:onProperty [ owl:inverseOf :isDefinedAs
@@ -328,12 +382,12 @@ owl:Thing rdfs:subClassOf [ rdf:type owl:Restriction ;
             owl:disjointWith :Goal .
 
 
-###  https://kastle-lab.github.io/tool-coupler/Deletion
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#Deletion
 :Deletion rdf:type owl:Class ;
           rdfs:subClassOf :Removal .
 
 
-###  https://kastle-lab.github.io/tool-coupler/Element
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#Element
 :Element rdf:type owl:Class ;
          rdfs:subClassOf [ rdf:type owl:Restriction ;
                            owl:onProperty :hasMetadata ;
@@ -357,17 +411,17 @@ owl:Thing rdfs:subClassOf [ rdf:type owl:Restriction ;
                           :Parameter .
 
 
-###  https://kastle-lab.github.io/tool-coupler/Examination
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#Examination
 :Examination rdf:type owl:Class ;
              rdfs:subClassOf :Analysis .
 
 
-###  https://kastle-lab.github.io/tool-coupler/Execution
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#Execution
 :Execution rdf:type owl:Class ;
            rdfs:subClassOf :Goal .
 
 
-###  https://kastle-lab.github.io/tool-coupler/FailureMode
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#FailureMode
 :FailureMode rdf:type owl:Class ;
              rdfs:subClassOf [ rdf:type owl:Restriction ;
                                owl:onProperty [ owl:inverseOf :hasFailureMode
@@ -386,22 +440,22 @@ owl:Thing rdfs:subClassOf [ rdf:type owl:Restriction ;
              owl:disjointWith :Tool .
 
 
-###  https://kastle-lab.github.io/tool-coupler/Filtering
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#Filtering
 :Filtering rdf:type owl:Class ;
            rdfs:subClassOf :Analysis .
 
 
-###  https://kastle-lab.github.io/tool-coupler/Format
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#Format
 :Format rdf:type owl:Class ;
         owl:disjointWith :Metadata .
 
 
-###  https://kastle-lab.github.io/tool-coupler/Generation
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#Generation
 :Generation rdf:type owl:Class ;
             rdfs:subClassOf :Goal .
 
 
-###  https://kastle-lab.github.io/tool-coupler/Goal
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#Goal
 :Goal rdf:type owl:Class ;
       rdfs:subClassOf [ rdf:type owl:Restriction ;
                         owl:onProperty :isDefinedAs ;
@@ -416,22 +470,22 @@ owl:Thing rdfs:subClassOf [ rdf:type owl:Restriction ;
                        :Tool .
 
 
-###  https://kastle-lab.github.io/tool-coupler/Inaction
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#Inaction
 :Inaction rdf:type owl:Class ;
           rdfs:subClassOf :Goal .
 
 
-###  https://kastle-lab.github.io/tool-coupler/Inout
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#Inout
 :Inout rdf:type owl:Class ;
        rdfs:subClassOf :Parameter .
 
 
-###  https://kastle-lab.github.io/tool-coupler/Input
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#Input
 :Input rdf:type owl:Class ;
        rdfs:subClassOf :Parameter .
 
 
-###  https://kastle-lab.github.io/tool-coupler/Location
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#Location
 :Location rdf:type owl:Class ;
           rdfs:subClassOf [ rdf:type owl:Restriction ;
                             owl:onProperty [ owl:inverseOf :hasLocation
@@ -461,7 +515,7 @@ owl:Thing rdfs:subClassOf [ rdf:type owl:Restriction ;
           owl:disjointWith :Metadata .
 
 
-###  https://kastle-lab.github.io/tool-coupler/Metadata
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#Metadata
 :Metadata rdf:type owl:Class ;
           rdfs:subClassOf [ rdf:type owl:Restriction ;
                             owl:onProperty :hasFormat ;
@@ -501,22 +555,22 @@ owl:Thing rdfs:subClassOf [ rdf:type owl:Restriction ;
                            :Tool .
 
 
-###  https://kastle-lab.github.io/tool-coupler/Modification
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#Modification
 :Modification rdf:type owl:Class ;
               rdfs:subClassOf :Update .
 
 
-###  https://kastle-lab.github.io/tool-coupler/Numeric
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#Numeric
 :Numeric rdf:type owl:Class ;
          rdfs:subClassOf :Sorting .
 
 
-###  https://kastle-lab.github.io/tool-coupler/Output
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#Output
 :Output rdf:type owl:Class ;
         rdfs:subClassOf :Parameter .
 
 
-###  https://kastle-lab.github.io/tool-coupler/Parameter
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#Parameter
 :Parameter rdf:type owl:Class ;
            rdfs:subClassOf [ rdf:type owl:Restriction ;
                              owl:onProperty :hasMetadata ;
@@ -560,22 +614,22 @@ owl:Thing rdfs:subClassOf [ rdf:type owl:Restriction ;
                             :Tool .
 
 
-###  https://kastle-lab.github.io/tool-coupler/Rank
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#Rank
 :Rank rdf:type owl:Class ;
       rdfs:subClassOf :Sorting .
 
 
-###  https://kastle-lab.github.io/tool-coupler/Removal
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#Removal
 :Removal rdf:type owl:Class ;
          rdfs:subClassOf :Update .
 
 
-###  https://kastle-lab.github.io/tool-coupler/Representation
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#Representation
 :Representation rdf:type owl:Class ;
                 rdfs:subClassOf :Conversion .
 
 
-###  https://kastle-lab.github.io/tool-coupler/RequirementStatus
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#RequirementStatus
 :RequirementStatus rdf:type owl:Class ;
                    rdfs:subClassOf [ rdf:type owl:Restriction ;
                                      owl:onProperty [ owl:inverseOf :hasRequirementStatus
@@ -584,25 +638,25 @@ owl:Thing rdfs:subClassOf [ rdf:type owl:Restriction ;
                                    ] .
 
 
-###  https://kastle-lab.github.io/tool-coupler/Resource
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#Resource
 :Resource rdf:type owl:Class .
 
 
-###  https://kastle-lab.github.io/tool-coupler/ResourceClass
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#ResourceClass
 :ResourceClass rdf:type owl:Class .
 
 
-###  https://kastle-lab.github.io/tool-coupler/Retrieval
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#Retrieval
 :Retrieval rdf:type owl:Class ;
            rdfs:subClassOf :Goal .
 
 
-###  https://kastle-lab.github.io/tool-coupler/Search
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#Search
 :Search rdf:type owl:Class ;
         rdfs:subClassOf :Retrieval .
 
 
-###  https://kastle-lab.github.io/tool-coupler/Server
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#Server
 :Server rdf:type owl:Class ;
         rdfs:subClassOf [ rdf:type owl:Restriction ;
                           owl:onProperty :hasMetadata ;
@@ -620,17 +674,17 @@ owl:Thing rdfs:subClassOf [ rdf:type owl:Restriction ;
         owl:disjointWith :Tool .
 
 
-###  https://kastle-lab.github.io/tool-coupler/Simulation
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#Simulation
 :Simulation rdf:type owl:Class ;
             rdfs:subClassOf :Goal .
 
 
-###  https://kastle-lab.github.io/tool-coupler/Sorting
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#Sorting
 :Sorting rdf:type owl:Class ;
          rdfs:subClassOf :Analysis .
 
 
-###  https://kastle-lab.github.io/tool-coupler/StateTransition
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#StateTransition
 :StateTransition rdf:type owl:Class ;
                  rdfs:subClassOf [ rdf:type owl:Restriction ;
                                    owl:onProperty [ owl:inverseOf :involves
@@ -645,7 +699,7 @@ owl:Thing rdfs:subClassOf [ rdf:type owl:Restriction ;
                  owl:disjointWith :Tool .
 
 
-###  https://kastle-lab.github.io/tool-coupler/Tool
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#Tool
 :Tool rdf:type owl:Class ;
       rdfs:subClassOf [ rdf:type owl:Restriction ;
                         owl:onProperty :hasFailureMode ;
@@ -682,22 +736,22 @@ owl:Thing rdfs:subClassOf [ rdf:type owl:Restriction ;
                       ] .
 
 
-###  https://kastle-lab.github.io/tool-coupler/Transformation
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#Transformation
 :Transformation rdf:type owl:Class ;
                 rdfs:subClassOf :Goal .
 
 
-###  https://kastle-lab.github.io/tool-coupler/Update
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#Update
 :Update rdf:type owl:Class ;
         rdfs:subClassOf :Transformation .
 
 
-###  https://kastle-lab.github.io/tool-coupler/Value
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#Value
 :Value rdf:type owl:Class ;
        rdfs:subClassOf :Conversion .
 
 
-###  https://kastle-lab.github.io/tool-coupler/Verification
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#Verification
 :Verification rdf:type owl:Class ;
               rdfs:subClassOf :Examination .
 
@@ -706,307 +760,307 @@ owl:Thing rdfs:subClassOf [ rdf:type owl:Restriction ;
 #    Individuals
 #################################################################
 
-###  https://kastle-lab.github.io/tool-coupler/AcquisitionDefinition
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#AcquisitionDefinition
 :AcquisitionDefinition rdf:type owl:NamedIndividual ,
                                 :Definition ;
                        :definitionAsString "Fetching existing data by a known identifier." .
 
 
-###  https://kastle-lab.github.io/tool-coupler/AdditionDefinition
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#AdditionDefinition
 :AdditionDefinition rdf:type owl:NamedIndividual ,
                              :Definition ;
                     :definitionAsString "Adding information to an existing artifact in the system." .
 
 
-###  https://kastle-lab.github.io/tool-coupler/AlphabeticDefinition
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#AlphabeticDefinition
 :AlphabeticDefinition rdf:type owl:NamedIndividual ,
                                :Definition ;
                       :definitionAsString "Ordering elements alphabetically." .
 
 
-###  https://kastle-lab.github.io/tool-coupler/AlphanumericDefinition
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#AlphanumericDefinition
 :AlphanumericDefinition rdf:type owl:NamedIndividual ,
                                  :Definition ;
                         :definitionAsString "Ordering strings by their combination of letters and digits." .
 
 
-###  https://kastle-lab.github.io/tool-coupler/AnalysisDefinition
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#AnalysisDefinition
 :AnalysisDefinition rdf:type owl:NamedIndividual ,
                              :Definition ;
                     :definitionAsString "Deriving insights about data structure, relationships, or subsets while preserving the source data." .
 
 
-###  https://kastle-lab.github.io/tool-coupler/Array
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#Array
 :Array rdf:type owl:NamedIndividual ,
                 :DataType .
 
 
-###  https://kastle-lab.github.io/tool-coupler/Audio
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#Audio
 :Audio rdf:type owl:NamedIndividual ,
                 :Format .
 
 
-###  https://kastle-lab.github.io/tool-coupler/Binary
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#Binary
 :Binary rdf:type owl:NamedIndividual ,
                  :ResourceClass .
 
 
-###  https://kastle-lab.github.io/tool-coupler/Boolean
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#Boolean
 :Boolean rdf:type owl:NamedIndividual ,
                   :DataType .
 
 
-###  https://kastle-lab.github.io/tool-coupler/CalculationDefinition
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#CalculationDefinition
 :CalculationDefinition rdf:type owl:NamedIndividual ,
                                 :Definition ;
                        :definitionAsString "Computing a numerical result." .
 
 
-###  https://kastle-lab.github.io/tool-coupler/ClearingDefinition
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#ClearingDefinition
 :ClearingDefinition rdf:type owl:NamedIndividual ,
                              :Definition ;
                     :definitionAsString "Removing all items from the target." .
 
 
-###  https://kastle-lab.github.io/tool-coupler/ComparisonDefinition
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#ComparisonDefinition
 :ComparisonDefinition rdf:type owl:NamedIndividual ,
                                :Definition ;
                       :definitionAsString "Assessing similarities and differences between two things." .
 
 
-###  https://kastle-lab.github.io/tool-coupler/ConversionDefinition
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#ConversionDefinition
 :ConversionDefinition rdf:type owl:NamedIndividual ,
                                :Definition ;
                       :definitionAsString "Changing the form of data." .
 
 
-###  https://kastle-lab.github.io/tool-coupler/DeletionDefinition
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#DeletionDefinition
 :DeletionDefinition rdf:type owl:NamedIndividual ,
                              :Definition ;
                     :definitionAsString "Removing a single item." .
 
 
-###  https://kastle-lab.github.io/tool-coupler/Dictionary
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#Dictionary
 :Dictionary rdf:type owl:NamedIndividual ,
                      :DataType .
 
 
-###  https://kastle-lab.github.io/tool-coupler/Directory
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#Directory
 :Directory rdf:type owl:NamedIndividual ,
                     :ResourceClass .
 
 
-###  https://kastle-lab.github.io/tool-coupler/ExaminationDefinition
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#ExaminationDefinition
 :ExaminationDefinition rdf:type owl:NamedIndividual ,
                                 :Definition ;
                        :definitionAsString "Inspecting or observing data." .
 
 
-###  https://kastle-lab.github.io/tool-coupler/ExecutionDefinition
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#ExecutionDefinition
 :ExecutionDefinition rdf:type owl:NamedIndividual ,
                               :Definition ;
                      :definitionAsString "Carrying out a command or operation." .
 
 
-###  https://kastle-lab.github.io/tool-coupler/File
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#File
 :File rdf:type owl:NamedIndividual ,
                :ResourceClass .
 
 
-###  https://kastle-lab.github.io/tool-coupler/FilteringDefinition
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#FilteringDefinition
 :FilteringDefinition rdf:type owl:NamedIndividual ,
                               :Definition ;
                      :definitionAsString "Excluding elements from a result based on criteria." .
 
 
-###  https://kastle-lab.github.io/tool-coupler/Float
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#Float
 :Float rdf:type owl:NamedIndividual ,
                 :DataType .
 
 
-###  https://kastle-lab.github.io/tool-coupler/Function
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#Function
 :Function rdf:type owl:NamedIndividual ,
                    :ResourceClass .
 
 
-###  https://kastle-lab.github.io/tool-coupler/GenerationDefinition
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#GenerationDefinition
 :GenerationDefinition rdf:type owl:NamedIndividual ,
                                :Definition ;
                       :definitionAsString "Creating content that has never existed in any format." .
 
 
-###  https://kastle-lab.github.io/tool-coupler/HTTP
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#HTTP
 :HTTP rdf:type owl:NamedIndividual ,
                :ResourceClass .
 
 
-###  https://kastle-lab.github.io/tool-coupler/HTTPError
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#HTTPError
 :HTTPError rdf:type owl:NamedIndividual ,
                     :FailureMode ;
            :hasContingencyPlan "If the status code is 404, verify that the URL passed to the tool is correct and retry the tool call only once. For all other error status codes, verify the tool and server, then try an alternative tool if available." ;
            :isRecoverable "true"^^xsd:boolean .
 
 
-###  https://kastle-lab.github.io/tool-coupler/Image
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#Image
 :Image rdf:type owl:NamedIndividual ,
                 :Format .
 
 
-###  https://kastle-lab.github.io/tool-coupler/InactionDefinition
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#InactionDefinition
 :InactionDefinition rdf:type owl:NamedIndividual ,
                              :Definition ;
                     :definitionAsString "Having no functional behavior or goal." .
 
 
-###  https://kastle-lab.github.io/tool-coupler/Integer
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#Integer
 :Integer rdf:type owl:NamedIndividual ,
                   :DataType .
 
 
-###  https://kastle-lab.github.io/tool-coupler/InvalidValue
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#InvalidValue
 :InvalidValue rdf:type owl:NamedIndividual ,
                        :FailureMode ;
               :hasContingencyPlan "Check the parameter value against the tool's allowed values or constraints, correct it, and retry the tool call." ;
               :isRecoverable "true"^^xsd:boolean .
 
 
-###  https://kastle-lab.github.io/tool-coupler/ModificationDefinition
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#ModificationDefinition
 :ModificationDefinition rdf:type owl:NamedIndividual ,
                                  :Definition ;
                         :definitionAsString "Replacing existing attribute values in place." .
 
 
-###  https://kastle-lab.github.io/tool-coupler/NumericDefinition
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#NumericDefinition
 :NumericDefinition rdf:type owl:NamedIndividual ,
                             :Definition ;
                    :definitionAsString "Ordering elements in numerical sequence." .
 
 
-###  https://kastle-lab.github.io/tool-coupler/Object
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#Object
 :Object rdf:type owl:NamedIndividual ,
                  :DataType .
 
 
-###  https://kastle-lab.github.io/tool-coupler/Optional
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#Optional
 :Optional rdf:type owl:NamedIndividual ,
                    :RequirementStatus .
 
 
-###  https://kastle-lab.github.io/tool-coupler/ParameterCountMismatch
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#ParameterCountMismatch
 :ParameterCountMismatch rdf:type owl:NamedIndividual ,
                                  :FailureMode ;
                         :hasContingencyPlan "You supplied more or fewer arguments than the tool accepts. List the tool's parameters from the schema and compare them to what you sent. Remove any argument not in the schema, and supply any omitted one from the conversation. Do not pad the call with placeholder or null arguments." ;
                         :isRecoverable "true"^^xsd:boolean .
 
 
-###  https://kastle-lab.github.io/tool-coupler/ParameterTypeMismatch
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#ParameterTypeMismatch
 :ParameterTypeMismatch rdf:type owl:NamedIndividual ,
                                 :FailureMode ;
                        :hasContingencyPlan "A parameter's value has the wrong type. Compare passed argument keys against tool signature. Keep the value and re-encode it to the declared type and then make another attempt to call the tool. Do not substitute a different value while fixing the type.\"" ;
                        :isRecoverable "true"^^xsd:boolean .
 
 
-###  https://kastle-lab.github.io/tool-coupler/RankDefinition
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#RankDefinition
 :RankDefinition rdf:type owl:NamedIndividual ,
                          :Definition ;
                 :definitionAsString "Ordering elements within a group by relative standing, priority, or score." .
 
 
-###  https://kastle-lab.github.io/tool-coupler/RemovalDefinition
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#RemovalDefinition
 :RemovalDefinition rdf:type owl:NamedIndividual ,
                             :Definition ;
                    :definitionAsString "Removing information from a system’s state." .
 
 
-###  https://kastle-lab.github.io/tool-coupler/RepresentationDefinition
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#RepresentationDefinition
 :RepresentationDefinition rdf:type owl:NamedIndividual ,
                                    :Definition ;
                           :definitionAsString "Changing how data is represented through its type or structure." .
 
 
-###  https://kastle-lab.github.io/tool-coupler/Required
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#Required
 :Required rdf:type owl:NamedIndividual ,
                    :RequirementStatus .
 
 
-###  https://kastle-lab.github.io/tool-coupler/RequiredParameterMissing
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#RequiredParameterMissing
 :RequiredParameterMissing rdf:type owl:NamedIndividual ,
                                    :FailureMode ;
                           :hasContingencyPlan "Identify the missing required parameter, obtain or infer its value from the context, and retry." ;
                           :isRecoverable "true"^^xsd:boolean .
 
 
-###  https://kastle-lab.github.io/tool-coupler/RetrievalDefinition
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#RetrievalDefinition
 :RetrievalDefinition rdf:type owl:NamedIndividual ,
                               :Definition ;
                      :definitionAsString "Accessing existing data." .
 
 
-###  https://kastle-lab.github.io/tool-coupler/SearchDefinition
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#SearchDefinition
 :SearchDefinition rdf:type owl:NamedIndividual ,
                            :Definition ;
                   :definitionAsString "Looking for existing data that matches a query or criteria." .
 
 
-###  https://kastle-lab.github.io/tool-coupler/Set
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#Set
 :Set rdf:type owl:NamedIndividual ,
               :DataType .
 
 
-###  https://kastle-lab.github.io/tool-coupler/SimulationDefinition
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#SimulationDefinition
 :SimulationDefinition rdf:type owl:NamedIndividual ,
                                :Definition ;
                       :definitionAsString "Imitating how a system or process operates." .
 
 
-###  https://kastle-lab.github.io/tool-coupler/SortingDefinition
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#SortingDefinition
 :SortingDefinition rdf:type owl:NamedIndividual ,
                             :Definition ;
                    :definitionAsString "Ordering elements by a chosen characteristic." .
 
 
-###  https://kastle-lab.github.io/tool-coupler/String
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#String
 :String rdf:type owl:NamedIndividual ,
                  :DataType .
 
 
-###  https://kastle-lab.github.io/tool-coupler/Text
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#Text
 :Text rdf:type owl:NamedIndividual ,
                :ResourceClass .
 
 
-###  https://kastle-lab.github.io/tool-coupler/ToolNotFound
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#ToolNotFound
 :ToolNotFound rdf:type owl:NamedIndividual ,
                        :FailureMode ;
               :hasContingencyPlan "Do not retry this tool name. Verify the tool name among the available tools and search for an alternative tool matching intent. Then call the correct matching tool, if available." ;
               :isRecoverable "false"^^xsd:boolean .
 
 
-###  https://kastle-lab.github.io/tool-coupler/TransformationDefinition
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#TransformationDefinition
 :TransformationDefinition rdf:type owl:NamedIndividual ,
                                    :Definition ;
                           :definitionAsString "Altering data." .
 
 
-###  https://kastle-lab.github.io/tool-coupler/UpdateDefinition
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#UpdateDefinition
 :UpdateDefinition rdf:type owl:NamedIndividual ,
                            :Definition ;
                   :definitionAsString "Changing data in a system’s state." .
 
 
-###  https://kastle-lab.github.io/tool-coupler/ValueDefinition
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#ValueDefinition
 :ValueDefinition rdf:type owl:NamedIndividual ,
                           :Definition ;
                  :definitionAsString "Converting the value held by a variable." .
 
 
-###  https://kastle-lab.github.io/tool-coupler/VerificationDefinition
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#VerificationDefinition
 :VerificationDefinition rdf:type owl:NamedIndividual ,
                                  :Definition ;
                         :definitionAsString "Checking whether defined criteria are met." .
 
 
-###  https://kastle-lab.github.io/tool-coupler/Video
+###  https://kastle-lab.github.io/tool-coupler/lod/ontology#Video
 :Video rdf:type owl:NamedIndividual ,
                 :Format .
 
