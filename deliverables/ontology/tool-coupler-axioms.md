@@ -179,8 +179,6 @@ inverse existential: `Definition SubClassOf inverse isDefinedAs some Goal`
 
 inverse qualified scoped functionality: `Definition SubClassOf inverse isDefinedAs max 1 Goal`
 
-qualified scoped functionality: `Goal SubClassOf isDefinedAs max 1 Definition`
-
 # Metadata hasName xsd:string
 existential: `Metadata SubClassOf hasName some xsd:string`
 

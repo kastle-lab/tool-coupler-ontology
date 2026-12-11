@@ -12,24 +12,6 @@
 #    Object Properties
 #################################################################
 
-###  https://kastle-lab.github.io/tool-coupler#involves
-:involves rdf:type owl:ObjectProperty ;
-          rdfs:domain :Goal ;
-          rdfs:range :StateTransition .
-
-
-###  https://kastle-lab.github.io/tool-coupler#isDefinedAs
-:isDefinedAs rdf:type owl:ObjectProperty ;
-             rdfs:domain :Goal ;
-             rdfs:range :Definition .
-
-
-###  https://kastle-lab.github.io/tool-coupler#triggers
-:triggers rdf:type owl:ObjectProperty ;
-          rdfs:domain :Tool ;
-          rdfs:range :StateTransition .
-
-
 ###  https://kastle-lab.github.io/tool-coupler/containsElement
 :containsElement rdf:type owl:ObjectProperty ;
                  rdfs:range :Element .
@@ -88,6 +70,18 @@
          rdfs:range :Tool .
 
 
+###  https://kastle-lab.github.io/tool-coupler/involves
+:involves rdf:type owl:ObjectProperty ;
+          rdfs:domain :Goal ;
+          rdfs:range :StateTransition .
+
+
+###  https://kastle-lab.github.io/tool-coupler/isDefinedAs
+:isDefinedAs rdf:type owl:ObjectProperty ;
+             rdfs:domain :Goal ;
+             rdfs:range :Definition .
+
+
 ###  https://kastle-lab.github.io/tool-coupler/isOfDataType
 :isOfDataType rdf:type owl:ObjectProperty ;
               rdfs:range :DataType .
@@ -99,11 +93,17 @@
                    rdfs:range :ResourceClass .
 
 
+###  https://kastle-lab.github.io/tool-coupler/triggers
+:triggers rdf:type owl:ObjectProperty ;
+          rdfs:domain :Tool ;
+          rdfs:range :StateTransition .
+
+
 #################################################################
 #    Data properties
 #################################################################
 
-###  https://kastle-lab.github.io/tool-coupler#definitionAsString
+###  https://kastle-lab.github.io/tool-coupler/definitionAsString
 :definitionAsString rdf:type owl:DatatypeProperty ;
                     rdfs:domain :Definition ;
                     rdfs:range xsd:string .
@@ -167,18 +167,6 @@
 
 ###  http://www.w3.org/2002/07/owl#Thing
 owl:Thing rdfs:subClassOf [ rdf:type owl:Restriction ;
-                            owl:onProperty :involves ;
-                            owl:allValuesFrom :StateTransition
-                          ] ,
-                          [ rdf:type owl:Restriction ;
-                            owl:onProperty :isDefinedAs ;
-                            owl:allValuesFrom :Definition
-                          ] ,
-                          [ rdf:type owl:Restriction ;
-                            owl:onProperty :triggers ;
-                            owl:allValuesFrom :StateTransition
-                          ] ,
-                          [ rdf:type owl:Restriction ;
                             owl:onProperty :containsElement ;
                             owl:allValuesFrom :Element
                           ] ,
@@ -215,8 +203,20 @@ owl:Thing rdfs:subClassOf [ rdf:type owl:Restriction ;
                             owl:allValuesFrom :Tool
                           ] ,
                           [ rdf:type owl:Restriction ;
+                            owl:onProperty :involves ;
+                            owl:allValuesFrom :StateTransition
+                          ] ,
+                          [ rdf:type owl:Restriction ;
+                            owl:onProperty :isDefinedAs ;
+                            owl:allValuesFrom :Definition
+                          ] ,
+                          [ rdf:type owl:Restriction ;
                             owl:onProperty :isOfDataType ;
                             owl:allValuesFrom :DataType
+                          ] ,
+                          [ rdf:type owl:Restriction ;
+                            owl:onProperty :triggers ;
+                            owl:allValuesFrom :StateTransition
                           ] ,
                           [ rdf:type owl:Restriction ;
                             owl:onProperty :definitionAsString ;
@@ -250,47 +250,6 @@ owl:Thing rdfs:subClassOf [ rdf:type owl:Restriction ;
                             owl:onProperty :locationAsString ;
                             owl:allValuesFrom xsd:string
                           ] .
-
-
-###  https://kastle-lab.github.io/tool-coupler#Definition
-:Definition rdf:type owl:Class ;
-            rdfs:subClassOf [ rdf:type owl:Restriction ;
-                              owl:onProperty [ owl:inverseOf :isDefinedAs
-                                             ] ;
-                              owl:someValuesFrom :Goal
-                            ] ,
-                            [ rdf:type owl:Restriction ;
-                              owl:onProperty [ owl:inverseOf :isDefinedAs
-                                             ] ;
-                              owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-                              owl:onClass :Goal
-                            ] ,
-                            [ rdf:type owl:Restriction ;
-                              owl:onProperty :definitionAsString ;
-                              owl:someValuesFrom xsd:string
-                            ] ,
-                            [ rdf:type owl:Restriction ;
-                              owl:onProperty :definitionAsString ;
-                              owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-                              owl:onDataRange xsd:string
-                            ] ;
-            owl:disjointWith :Goal .
-
-
-###  https://kastle-lab.github.io/tool-coupler#StateTransition
-:StateTransition rdf:type owl:Class ;
-                 rdfs:subClassOf [ rdf:type owl:Restriction ;
-                                   owl:onProperty [ owl:inverseOf :involves
-                                                  ] ;
-                                   owl:someValuesFrom :Goal
-                                 ] ,
-                                 [ rdf:type owl:Restriction ;
-                                   owl:onProperty [ owl:inverseOf :triggers
-                                                  ] ;
-                                   owl:someValuesFrom :Tool
-                                 ] ;
-                 owl:disjointWith :Goal ,
-                                  :Tool .
 
 
 ###  https://kastle-lab.github.io/tool-coupler/Acquisition
@@ -342,6 +301,31 @@ owl:Thing rdfs:subClassOf [ rdf:type owl:Restriction ;
 :DataType rdf:type owl:Class ;
           owl:disjointWith :Element ,
                            :Parameter .
+
+
+###  https://kastle-lab.github.io/tool-coupler/Definition
+:Definition rdf:type owl:Class ;
+            rdfs:subClassOf [ rdf:type owl:Restriction ;
+                              owl:onProperty [ owl:inverseOf :isDefinedAs
+                                             ] ;
+                              owl:someValuesFrom :Goal
+                            ] ,
+                            [ rdf:type owl:Restriction ;
+                              owl:onProperty [ owl:inverseOf :isDefinedAs
+                                             ] ;
+                              owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                              owl:onClass :Goal
+                            ] ,
+                            [ rdf:type owl:Restriction ;
+                              owl:onProperty :definitionAsString ;
+                              owl:someValuesFrom xsd:string
+                            ] ,
+                            [ rdf:type owl:Restriction ;
+                              owl:onProperty :definitionAsString ;
+                              owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                              owl:onDataRange xsd:string
+                            ] ;
+            owl:disjointWith :Goal .
 
 
 ###  https://kastle-lab.github.io/tool-coupler/Deletion
@@ -427,13 +411,9 @@ owl:Thing rdfs:subClassOf [ rdf:type owl:Restriction ;
                         owl:onProperty [ owl:inverseOf :hasGoal
                                        ] ;
                         owl:someValuesFrom :Tool
-                      ] ,
-                      [ rdf:type owl:Restriction ;
-                        owl:onProperty :isDefinedAs ;
-                        owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-                        owl:onClass :Definition
                       ] ;
-      owl:disjointWith :Tool .
+      owl:disjointWith :StateTransition ,
+                       :Tool .
 
 
 ###  https://kastle-lab.github.io/tool-coupler/Inaction
@@ -650,6 +630,21 @@ owl:Thing rdfs:subClassOf [ rdf:type owl:Restriction ;
          rdfs:subClassOf :Analysis .
 
 
+###  https://kastle-lab.github.io/tool-coupler/StateTransition
+:StateTransition rdf:type owl:Class ;
+                 rdfs:subClassOf [ rdf:type owl:Restriction ;
+                                   owl:onProperty [ owl:inverseOf :involves
+                                                  ] ;
+                                   owl:someValuesFrom :Goal
+                                 ] ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty [ owl:inverseOf :triggers
+                                                  ] ;
+                                   owl:someValuesFrom :Tool
+                                 ] ;
+                 owl:disjointWith :Tool .
+
+
 ###  https://kastle-lab.github.io/tool-coupler/Tool
 :Tool rdf:type owl:Class ;
       rdfs:subClassOf [ rdf:type owl:Restriction ;
@@ -711,172 +706,34 @@ owl:Thing rdfs:subClassOf [ rdf:type owl:Restriction ;
 #    Individuals
 #################################################################
 
-###  https://kastle-lab.github.io/tool-coupler#AcquisitionDefinition
+###  https://kastle-lab.github.io/tool-coupler/AcquisitionDefinition
 :AcquisitionDefinition rdf:type owl:NamedIndividual ,
                                 :Definition ;
                        :definitionAsString "Obtain/Fetch data from a known identifier" .
 
 
-###  https://kastle-lab.github.io/tool-coupler#AdditionDefinition
+###  https://kastle-lab.github.io/tool-coupler/AdditionDefinition
 :AdditionDefinition rdf:type owl:NamedIndividual ,
                              :Definition ;
                     :definitionAsString "Extending or adding new information to the state of the system on an already existing artifact" .
 
 
-###  https://kastle-lab.github.io/tool-coupler#AlphabeticDefinition
+###  https://kastle-lab.github.io/tool-coupler/AlphabeticDefinition
 :AlphabeticDefinition rdf:type owl:NamedIndividual ,
                                :Definition ;
                       :definitionAsString "Ordering based on alphabetical sequence" .
 
 
-###  https://kastle-lab.github.io/tool-coupler#AlphanumericDefinition
+###  https://kastle-lab.github.io/tool-coupler/AlphanumericDefinition
 :AlphanumericDefinition rdf:type owl:NamedIndividual ,
                                  :Definition ;
                         :definitionAsString "Ordering based on mixed alphabetic and numeric characters within a string" .
 
 
-###  https://kastle-lab.github.io/tool-coupler#AnalysisDefinition
+###  https://kastle-lab.github.io/tool-coupler/AnalysisDefinition
 :AnalysisDefinition rdf:type owl:NamedIndividual ,
                              :Definition ;
                     :definitionAsString "Deriving structural, relational, or subset insights without altering source data" .
-
-
-###  https://kastle-lab.github.io/tool-coupler#CalculationDefinition
-:CalculationDefinition rdf:type owl:NamedIndividual ,
-                                :Definition ;
-                       :definitionAsString "Computation of numbers" .
-
-
-###  https://kastle-lab.github.io/tool-coupler#ClearingDefinition
-:ClearingDefinition rdf:type owl:NamedIndividual ,
-                             :Definition ;
-                    :definitionAsString "Complete removal" .
-
-
-###  https://kastle-lab.github.io/tool-coupler#ComparisonDefinition
-:ComparisonDefinition rdf:type owl:NamedIndividual ,
-                               :Definition ;
-                      :definitionAsString "Evaluation of similarity and difference between two things" .
-
-
-###  https://kastle-lab.github.io/tool-coupler#ConversionDefinition
-:ConversionDefinition rdf:type owl:NamedIndividual ,
-                               :Definition ;
-                      :definitionAsString "Modifying the form of something" .
-
-
-###  https://kastle-lab.github.io/tool-coupler#DeletionDefinition
-:DeletionDefinition rdf:type owl:NamedIndividual ,
-                             :Definition ;
-                    :definitionAsString "Singular removal" .
-
-
-###  https://kastle-lab.github.io/tool-coupler#ExaminationDefinition
-:ExaminationDefinition rdf:type owl:NamedIndividual ,
-                                :Definition ;
-                       :definitionAsString "Inspection or observation" .
-
-
-###  https://kastle-lab.github.io/tool-coupler#ExecutionDefinition
-:ExecutionDefinition rdf:type owl:NamedIndividual ,
-                              :Definition ;
-                     :definitionAsString "Putting something into effect, like executing a command" .
-
-
-###  https://kastle-lab.github.io/tool-coupler#FilteringDefinition
-:FilteringDefinition rdf:type owl:NamedIndividual ,
-                              :Definition ;
-                     :definitionAsString "Holding back elements" .
-
-
-###  https://kastle-lab.github.io/tool-coupler#GenerationDefinition
-:GenerationDefinition rdf:type owl:NamedIndividual ,
-                               :Definition ;
-                      :definitionAsString "The act or instance of producing new content that did not exist in another format beforehand. I.e., generating new images, files, videos, etc." .
-
-
-###  https://kastle-lab.github.io/tool-coupler#InactionDefinition
-:InactionDefinition rdf:type owl:NamedIndividual ,
-                             :Definition ;
-                    :definitionAsString "Non-functional or no goal" .
-
-
-###  https://kastle-lab.github.io/tool-coupler#ModificationDefinition
-:ModificationDefinition rdf:type owl:NamedIndividual ,
-                                 :Definition ;
-                        :definitionAsString "Replacing existing attribute values in place" .
-
-
-###  https://kastle-lab.github.io/tool-coupler#NumericDefinition
-:NumericDefinition rdf:type owl:NamedIndividual ,
-                            :Definition ;
-                   :definitionAsString "Ordering based on sequential numbering" .
-
-
-###  https://kastle-lab.github.io/tool-coupler#RankDefinition
-:RankDefinition rdf:type owl:NamedIndividual ,
-                         :Definition ;
-                :definitionAsString "Ordering elements by relative standing, priority, or score within a group" .
-
-
-###  https://kastle-lab.github.io/tool-coupler#RemovalDefinition
-:RemovalDefinition rdf:type owl:NamedIndividual ,
-                            :Definition ;
-                   :definitionAsString "Remove information from the state of the system" .
-
-
-###  https://kastle-lab.github.io/tool-coupler#RepresentationDefinition
-:RepresentationDefinition rdf:type owl:NamedIndividual ,
-                                   :Definition ;
-                          :definitionAsString "Alteration of machine data types and structures" .
-
-
-###  https://kastle-lab.github.io/tool-coupler#RetrievalDefinition
-:RetrievalDefinition rdf:type owl:NamedIndividual ,
-                              :Definition ;
-                     :definitionAsString "Accessing existing data" .
-
-
-###  https://kastle-lab.github.io/tool-coupler#SearchDefinition
-:SearchDefinition rdf:type owl:NamedIndividual ,
-                           :Definition ;
-                  :definitionAsString "To discover" .
-
-
-###  https://kastle-lab.github.io/tool-coupler#SimulationDefinition
-:SimulationDefinition rdf:type owl:NamedIndividual ,
-                               :Definition ;
-                      :definitionAsString "Imitative representation of the functioning of one system or process" .
-
-
-###  https://kastle-lab.github.io/tool-coupler#SortingDefinition
-:SortingDefinition rdf:type owl:NamedIndividual ,
-                            :Definition ;
-                   :definitionAsString "Ordering elements based on some characteristic" .
-
-
-###  https://kastle-lab.github.io/tool-coupler#TransformationDefinition
-:TransformationDefinition rdf:type owl:NamedIndividual ,
-                                   :Definition ;
-                          :definitionAsString "The alteration of data" .
-
-
-###  https://kastle-lab.github.io/tool-coupler#UpdateDefinition
-:UpdateDefinition rdf:type owl:NamedIndividual ,
-                           :Definition ;
-                  :definitionAsString "Active modification to data within the state of a system" .
-
-
-###  https://kastle-lab.github.io/tool-coupler#ValueDefinition
-:ValueDefinition rdf:type owl:NamedIndividual ,
-                          :Definition ;
-                 :definitionAsString "Value possession of the variable" .
-
-
-###  https://kastle-lab.github.io/tool-coupler#VerificationDefinition
-:VerificationDefinition rdf:type owl:NamedIndividual ,
-                                 :Definition ;
-                        :definitionAsString "Confirmation of some defined criteria" .
 
 
 ###  https://kastle-lab.github.io/tool-coupler/Array
@@ -899,6 +756,36 @@ owl:Thing rdfs:subClassOf [ rdf:type owl:Restriction ;
                   :DataType .
 
 
+###  https://kastle-lab.github.io/tool-coupler/CalculationDefinition
+:CalculationDefinition rdf:type owl:NamedIndividual ,
+                                :Definition ;
+                       :definitionAsString "Computation of numbers" .
+
+
+###  https://kastle-lab.github.io/tool-coupler/ClearingDefinition
+:ClearingDefinition rdf:type owl:NamedIndividual ,
+                             :Definition ;
+                    :definitionAsString "Complete removal" .
+
+
+###  https://kastle-lab.github.io/tool-coupler/ComparisonDefinition
+:ComparisonDefinition rdf:type owl:NamedIndividual ,
+                               :Definition ;
+                      :definitionAsString "Evaluation of similarity and difference between two things" .
+
+
+###  https://kastle-lab.github.io/tool-coupler/ConversionDefinition
+:ConversionDefinition rdf:type owl:NamedIndividual ,
+                               :Definition ;
+                      :definitionAsString "Modifying the form of something" .
+
+
+###  https://kastle-lab.github.io/tool-coupler/DeletionDefinition
+:DeletionDefinition rdf:type owl:NamedIndividual ,
+                             :Definition ;
+                    :definitionAsString "Singular removal" .
+
+
 ###  https://kastle-lab.github.io/tool-coupler/Dictionary
 :Dictionary rdf:type owl:NamedIndividual ,
                      :DataType .
@@ -909,9 +796,27 @@ owl:Thing rdfs:subClassOf [ rdf:type owl:Restriction ;
                     :ResourceClass .
 
 
+###  https://kastle-lab.github.io/tool-coupler/ExaminationDefinition
+:ExaminationDefinition rdf:type owl:NamedIndividual ,
+                                :Definition ;
+                       :definitionAsString "Inspection or observation" .
+
+
+###  https://kastle-lab.github.io/tool-coupler/ExecutionDefinition
+:ExecutionDefinition rdf:type owl:NamedIndividual ,
+                              :Definition ;
+                     :definitionAsString "Putting something into effect, like executing a command" .
+
+
 ###  https://kastle-lab.github.io/tool-coupler/File
 :File rdf:type owl:NamedIndividual ,
                :ResourceClass .
+
+
+###  https://kastle-lab.github.io/tool-coupler/FilteringDefinition
+:FilteringDefinition rdf:type owl:NamedIndividual ,
+                              :Definition ;
+                     :definitionAsString "Holding back elements" .
 
 
 ###  https://kastle-lab.github.io/tool-coupler/Float
@@ -922,6 +827,12 @@ owl:Thing rdfs:subClassOf [ rdf:type owl:Restriction ;
 ###  https://kastle-lab.github.io/tool-coupler/Function
 :Function rdf:type owl:NamedIndividual ,
                    :ResourceClass .
+
+
+###  https://kastle-lab.github.io/tool-coupler/GenerationDefinition
+:GenerationDefinition rdf:type owl:NamedIndividual ,
+                               :Definition ;
+                      :definitionAsString "The act or instance of producing new content that did not exist in another format beforehand. I.e., generating new images, files, videos, etc." .
 
 
 ###  https://kastle-lab.github.io/tool-coupler/HTTP
@@ -941,6 +852,12 @@ owl:Thing rdfs:subClassOf [ rdf:type owl:Restriction ;
                 :Format .
 
 
+###  https://kastle-lab.github.io/tool-coupler/InactionDefinition
+:InactionDefinition rdf:type owl:NamedIndividual ,
+                             :Definition ;
+                    :definitionAsString "Non-functional or no goal" .
+
+
 ###  https://kastle-lab.github.io/tool-coupler/Integer
 :Integer rdf:type owl:NamedIndividual ,
                   :DataType .
@@ -951,6 +868,18 @@ owl:Thing rdfs:subClassOf [ rdf:type owl:Restriction ;
                        :FailureMode ;
               :hasContingencyPlan "Check the parameter value against the tool's allowed values or constraints, correct it, and retry the tool call." ;
               :isRecoverable "true"^^xsd:boolean .
+
+
+###  https://kastle-lab.github.io/tool-coupler/ModificationDefinition
+:ModificationDefinition rdf:type owl:NamedIndividual ,
+                                 :Definition ;
+                        :definitionAsString "Replacing existing attribute values in place" .
+
+
+###  https://kastle-lab.github.io/tool-coupler/NumericDefinition
+:NumericDefinition rdf:type owl:NamedIndividual ,
+                            :Definition ;
+                   :definitionAsString "Ordering based on sequential numbering" .
 
 
 ###  https://kastle-lab.github.io/tool-coupler/Object
@@ -977,6 +906,24 @@ owl:Thing rdfs:subClassOf [ rdf:type owl:Restriction ;
                        :isRecoverable "true"^^xsd:boolean .
 
 
+###  https://kastle-lab.github.io/tool-coupler/RankDefinition
+:RankDefinition rdf:type owl:NamedIndividual ,
+                         :Definition ;
+                :definitionAsString "Ordering elements by relative standing, priority, or score within a group" .
+
+
+###  https://kastle-lab.github.io/tool-coupler/RemovalDefinition
+:RemovalDefinition rdf:type owl:NamedIndividual ,
+                            :Definition ;
+                   :definitionAsString "Remove information from the state of the system" .
+
+
+###  https://kastle-lab.github.io/tool-coupler/RepresentationDefinition
+:RepresentationDefinition rdf:type owl:NamedIndividual ,
+                                   :Definition ;
+                          :definitionAsString "Alteration of machine data types and structures" .
+
+
 ###  https://kastle-lab.github.io/tool-coupler/Required
 :Required rdf:type owl:NamedIndividual ,
                    :RequirementStatus .
@@ -989,9 +936,33 @@ owl:Thing rdfs:subClassOf [ rdf:type owl:Restriction ;
                           :isRecoverable "true"^^xsd:boolean .
 
 
+###  https://kastle-lab.github.io/tool-coupler/RetrievalDefinition
+:RetrievalDefinition rdf:type owl:NamedIndividual ,
+                              :Definition ;
+                     :definitionAsString "Accessing existing data" .
+
+
+###  https://kastle-lab.github.io/tool-coupler/SearchDefinition
+:SearchDefinition rdf:type owl:NamedIndividual ,
+                           :Definition ;
+                  :definitionAsString "To discover" .
+
+
 ###  https://kastle-lab.github.io/tool-coupler/Set
 :Set rdf:type owl:NamedIndividual ,
               :DataType .
+
+
+###  https://kastle-lab.github.io/tool-coupler/SimulationDefinition
+:SimulationDefinition rdf:type owl:NamedIndividual ,
+                               :Definition ;
+                      :definitionAsString "Imitative representation of the functioning of one system or process" .
+
+
+###  https://kastle-lab.github.io/tool-coupler/SortingDefinition
+:SortingDefinition rdf:type owl:NamedIndividual ,
+                            :Definition ;
+                   :definitionAsString "Ordering elements based on some characteristic" .
 
 
 ###  https://kastle-lab.github.io/tool-coupler/String
@@ -1011,6 +982,30 @@ owl:Thing rdfs:subClassOf [ rdf:type owl:Restriction ;
               :isRecoverable "false"^^xsd:boolean .
 
 
+###  https://kastle-lab.github.io/tool-coupler/TransformationDefinition
+:TransformationDefinition rdf:type owl:NamedIndividual ,
+                                   :Definition ;
+                          :definitionAsString "The alteration of data" .
+
+
+###  https://kastle-lab.github.io/tool-coupler/UpdateDefinition
+:UpdateDefinition rdf:type owl:NamedIndividual ,
+                           :Definition ;
+                  :definitionAsString "Active modification to data within the state of a system" .
+
+
+###  https://kastle-lab.github.io/tool-coupler/ValueDefinition
+:ValueDefinition rdf:type owl:NamedIndividual ,
+                          :Definition ;
+                 :definitionAsString "Value possession of the variable" .
+
+
+###  https://kastle-lab.github.io/tool-coupler/VerificationDefinition
+:VerificationDefinition rdf:type owl:NamedIndividual ,
+                                 :Definition ;
+                        :definitionAsString "Confirmation of some defined criteria" .
+
+
 ###  https://kastle-lab.github.io/tool-coupler/Video
 :Video rdf:type owl:NamedIndividual ,
                 :Format .
@@ -1019,27 +1014,6 @@ owl:Thing rdfs:subClassOf [ rdf:type owl:Restriction ;
 #################################################################
 #    General axioms
 #################################################################
-
-[ rdf:type owl:Restriction ;
-  owl:onProperty :involves ;
-  owl:someValuesFrom owl:Thing ;
-  rdfs:subClassOf :Goal
-] .
-
-
-[ rdf:type owl:Restriction ;
-  owl:onProperty :isDefinedAs ;
-  owl:someValuesFrom owl:Thing ;
-  rdfs:subClassOf :Goal
-] .
-
-
-[ rdf:type owl:Restriction ;
-  owl:onProperty :triggers ;
-  owl:someValuesFrom owl:Thing ;
-  rdfs:subClassOf :Tool
-] .
-
 
 [ rdf:type owl:Restriction ;
   owl:onProperty :hasFailureMode ;
@@ -1087,6 +1061,27 @@ owl:Thing rdfs:subClassOf [ rdf:type owl:Restriction ;
   owl:onProperty :hasTool ;
   owl:someValuesFrom owl:Thing ;
   rdfs:subClassOf :Server
+] .
+
+
+[ rdf:type owl:Restriction ;
+  owl:onProperty :involves ;
+  owl:someValuesFrom owl:Thing ;
+  rdfs:subClassOf :Goal
+] .
+
+
+[ rdf:type owl:Restriction ;
+  owl:onProperty :isDefinedAs ;
+  owl:someValuesFrom owl:Thing ;
+  rdfs:subClassOf :Goal
+] .
+
+
+[ rdf:type owl:Restriction ;
+  owl:onProperty :triggers ;
+  owl:someValuesFrom owl:Thing ;
+  rdfs:subClassOf :Tool
 ] .
 
 

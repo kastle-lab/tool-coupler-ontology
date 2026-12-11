@@ -646,7 +646,6 @@ if __name__ == "__main__":
             "Element hasMetadata Metadata",
             "FailureMode hasContingencyPlan xsd:string",
             "Tool hasGoal Goal",
-            "Goal isDefinedAs Definition",
             "Definition definitionAsString xsd:string"
         ]
 
