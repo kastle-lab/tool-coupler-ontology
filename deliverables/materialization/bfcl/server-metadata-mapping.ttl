@@ -1,0 +1,166 @@
+@prefix tc-ont: <https://kastle-lab.github.io/tool-coupler/lod/ontology#> .
+@prefix tc-r: <https://kastle-lab.github.io/tool-coupler/lod/resource#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+tc-r:server.BFCL_v4_irrelevance a tc-ont:Server ;
+    tc-ont:hasMetadata tc-r:serverMetadata.BFCL_v4_irrelevance .
+
+tc-r:server.BFCL_v4_live_irrelevance a tc-ont:Server ;
+    tc-ont:hasMetadata tc-r:serverMetadata.BFCL_v4_live_irrelevance .
+
+tc-r:server.BFCL_v4_live_multiple a tc-ont:Server ;
+    tc-ont:hasMetadata tc-r:serverMetadata.BFCL_v4_live_multiple .
+
+tc-r:server.BFCL_v4_live_parallel a tc-ont:Server ;
+    tc-ont:hasMetadata tc-r:serverMetadata.BFCL_v4_live_parallel .
+
+tc-r:server.BFCL_v4_live_parallel_multiple a tc-ont:Server ;
+    tc-ont:hasMetadata tc-r:serverMetadata.BFCL_v4_live_parallel_multiple .
+
+tc-r:server.BFCL_v4_live_relevance a tc-ont:Server ;
+    tc-ont:hasMetadata tc-r:serverMetadata.BFCL_v4_live_relevance .
+
+tc-r:server.BFCL_v4_live_simple a tc-ont:Server ;
+    tc-ont:hasMetadata tc-r:serverMetadata.BFCL_v4_live_simple .
+
+tc-r:server.BFCL_v4_multiple a tc-ont:Server ;
+    tc-ont:hasMetadata tc-r:serverMetadata.BFCL_v4_multiple .
+
+tc-r:server.BFCL_v4_parallel a tc-ont:Server ;
+    tc-ont:hasMetadata tc-r:serverMetadata.BFCL_v4_parallel .
+
+tc-r:server.BFCL_v4_parallel_multiple a tc-ont:Server ;
+    tc-ont:hasMetadata tc-r:serverMetadata.BFCL_v4_parallel_multiple .
+
+tc-r:server.BFCL_v4_simple_java a tc-ont:Server ;
+    tc-ont:hasMetadata tc-r:serverMetadata.BFCL_v4_simple_java .
+
+tc-r:server.BFCL_v4_simple_javascript a tc-ont:Server ;
+    tc-ont:hasMetadata tc-r:serverMetadata.BFCL_v4_simple_javascript .
+
+tc-r:server.BFCL_v4_simple_python a tc-ont:Server ;
+    tc-ont:hasMetadata tc-r:serverMetadata.BFCL_v4_simple_python .
+
+tc-r:server.multi_turn_func_doc%2Fgorilla_file_system a tc-ont:Server ;
+    tc-ont:hasMetadata tc-r:serverMetadata.multi_turn_func_doc%2Fgorilla_file_system .
+
+tc-r:server.multi_turn_func_doc%2Fmath_api a tc-ont:Server ;
+    tc-ont:hasMetadata tc-r:serverMetadata.multi_turn_func_doc%2Fmath_api .
+
+tc-r:server.multi_turn_func_doc%2Fmemory_kv a tc-ont:Server ;
+    tc-ont:hasMetadata tc-r:serverMetadata.multi_turn_func_doc%2Fmemory_kv .
+
+tc-r:server.multi_turn_func_doc%2Fmemory_rec_sum a tc-ont:Server ;
+    tc-ont:hasMetadata tc-r:serverMetadata.multi_turn_func_doc%2Fmemory_rec_sum .
+
+tc-r:server.multi_turn_func_doc%2Fmemory_vector a tc-ont:Server ;
+    tc-ont:hasMetadata tc-r:serverMetadata.multi_turn_func_doc%2Fmemory_vector .
+
+tc-r:server.multi_turn_func_doc%2Fmessage_api a tc-ont:Server ;
+    tc-ont:hasMetadata tc-r:serverMetadata.multi_turn_func_doc%2Fmessage_api .
+
+tc-r:server.multi_turn_func_doc%2Fposting_api a tc-ont:Server ;
+    tc-ont:hasMetadata tc-r:serverMetadata.multi_turn_func_doc%2Fposting_api .
+
+tc-r:server.multi_turn_func_doc%2Fticket_api a tc-ont:Server ;
+    tc-ont:hasMetadata tc-r:serverMetadata.multi_turn_func_doc%2Fticket_api .
+
+tc-r:server.multi_turn_func_doc%2Ftrading_bot a tc-ont:Server ;
+    tc-ont:hasMetadata tc-r:serverMetadata.multi_turn_func_doc%2Ftrading_bot .
+
+tc-r:server.multi_turn_func_doc%2Ftravel_booking a tc-ont:Server ;
+    tc-ont:hasMetadata tc-r:serverMetadata.multi_turn_func_doc%2Ftravel_booking .
+
+tc-r:server.multi_turn_func_doc%2Fvehicle_control a tc-ont:Server ;
+    tc-ont:hasMetadata tc-r:serverMetadata.multi_turn_func_doc%2Fvehicle_control .
+
+tc-r:server.multi_turn_func_doc%2Fweb_search a tc-ont:Server ;
+    tc-ont:hasMetadata tc-r:serverMetadata.multi_turn_func_doc%2Fweb_search .
+
+tc-r:serverMetadata.BFCL_v4_irrelevance a tc-ont:Metadata ;
+    tc-ont:hasName "BFCL_v4_irrelevance"^^xsd:string .
+
+tc-r:serverMetadata.BFCL_v4_live_irrelevance a tc-ont:Metadata ;
+    tc-ont:hasName "BFCL_v4_live_irrelevance"^^xsd:string .
+
+tc-r:serverMetadata.BFCL_v4_live_multiple a tc-ont:Metadata ;
+    tc-ont:hasName "BFCL_v4_live_multiple"^^xsd:string .
+
+tc-r:serverMetadata.BFCL_v4_live_parallel a tc-ont:Metadata ;
+    tc-ont:hasName "BFCL_v4_live_parallel"^^xsd:string .
+
+tc-r:serverMetadata.BFCL_v4_live_parallel_multiple a tc-ont:Metadata ;
+    tc-ont:hasName "BFCL_v4_live_parallel_multiple"^^xsd:string .
+
+tc-r:serverMetadata.BFCL_v4_live_relevance a tc-ont:Metadata ;
+    tc-ont:hasName "BFCL_v4_live_relevance"^^xsd:string .
+
+tc-r:serverMetadata.BFCL_v4_live_simple a tc-ont:Metadata ;
+    tc-ont:hasName "BFCL_v4_live_simple"^^xsd:string .
+
+tc-r:serverMetadata.BFCL_v4_multiple a tc-ont:Metadata ;
+    tc-ont:hasName "BFCL_v4_multiple"^^xsd:string .
+
+tc-r:serverMetadata.BFCL_v4_parallel a tc-ont:Metadata ;
+    tc-ont:hasName "BFCL_v4_parallel"^^xsd:string .
+
+tc-r:serverMetadata.BFCL_v4_parallel_multiple a tc-ont:Metadata ;
+    tc-ont:hasName "BFCL_v4_parallel_multiple"^^xsd:string .
+
+tc-r:serverMetadata.BFCL_v4_simple_java a tc-ont:Metadata ;
+    tc-ont:hasName "BFCL_v4_simple_java"^^xsd:string .
+
+tc-r:serverMetadata.BFCL_v4_simple_javascript a tc-ont:Metadata ;
+    tc-ont:hasName "BFCL_v4_simple_javascript"^^xsd:string .
+
+tc-r:serverMetadata.BFCL_v4_simple_python a tc-ont:Metadata ;
+    tc-ont:hasName "BFCL_v4_simple_python"^^xsd:string .
+
+tc-r:serverMetadata.multi_turn_func_doc%2Fgorilla_file_system a tc-ont:Metadata ;
+    tc-ont:hasDescription "This tool belongs to the Gorilla file system. It is a simple file system that allows users to perform basic file operations such as navigating directories, creating files and directories, reading and writing to files, etc."^^xsd:string ;
+    tc-ont:hasName "multi_turn_func_doc/gorilla_file_system"^^xsd:string .
+
+tc-r:serverMetadata.multi_turn_func_doc%2Fmath_api a tc-ont:Metadata ;
+    tc-ont:hasDescription "This tool belongs to the Math API, which provides various mathematical operations."^^xsd:string ;
+    tc-ont:hasName "multi_turn_func_doc/math_api"^^xsd:string .
+
+tc-r:serverMetadata.multi_turn_func_doc%2Fmemory_kv a tc-ont:Metadata ;
+    tc-ont:hasDescription "This tool belongs to the memory suite, which provides APIs to interact with a key-value based memory system."^^xsd:string ;
+    tc-ont:hasName "multi_turn_func_doc/memory_kv"^^xsd:string .
+
+tc-r:serverMetadata.multi_turn_func_doc%2Fmemory_rec_sum a tc-ont:Metadata ;
+    tc-ont:hasDescription "This tool belongs to the memory suite, which provides APIs to manage memory data via recursive summarization."^^xsd:string ;
+    tc-ont:hasName "multi_turn_func_doc/memory_rec_sum"^^xsd:string .
+
+tc-r:serverMetadata.multi_turn_func_doc%2Fmemory_vector a tc-ont:Metadata ;
+    tc-ont:hasDescription "This tool belongs to the memory suite, which provides APIs to interact with a key-value based memory system."^^xsd:string ;
+    tc-ont:hasName "multi_turn_func_doc/memory_vector"^^xsd:string .
+
+tc-r:serverMetadata.multi_turn_func_doc%2Fmessage_api a tc-ont:Metadata ;
+    tc-ont:hasDescription "This tool belongs to the Message API, which is used to manage user interactions in a workspace."^^xsd:string ;
+    tc-ont:hasName "multi_turn_func_doc/message_api"^^xsd:string .
+
+tc-r:serverMetadata.multi_turn_func_doc%2Fposting_api a tc-ont:Metadata ;
+    tc-ont:hasDescription "This tool belongs to the TwitterAPI, which provides core functionality for posting tweets, retweeting, commenting, and following users on Twitter."^^xsd:string ;
+    tc-ont:hasName "multi_turn_func_doc/posting_api"^^xsd:string .
+
+tc-r:serverMetadata.multi_turn_func_doc%2Fticket_api a tc-ont:Metadata ;
+    tc-ont:hasDescription "This tool belongs to the ticketing system that is part of a company, which allows users to create, view, and manage support business tickets."^^xsd:string ;
+    tc-ont:hasName "multi_turn_func_doc/ticket_api"^^xsd:string .
+
+tc-r:serverMetadata.multi_turn_func_doc%2Ftrading_bot a tc-ont:Metadata ;
+    tc-ont:hasDescription "This tool belongs to the trading system, which allows users to trade stocks, manage their account, and view stock information."^^xsd:string ;
+    tc-ont:hasName "multi_turn_func_doc/trading_bot"^^xsd:string .
+
+tc-r:serverMetadata.multi_turn_func_doc%2Ftravel_booking a tc-ont:Metadata ;
+    tc-ont:hasDescription "This tool belongs to the travel system, which allows users to book flights, manage credit cards, and view budget information."^^xsd:string ;
+    tc-ont:hasName "multi_turn_func_doc/travel_booking"^^xsd:string .
+
+tc-r:serverMetadata.multi_turn_func_doc%2Fvehicle_control a tc-ont:Metadata ;
+    tc-ont:hasDescription "This tool belongs to the vehicle control system, which allows users to control various aspects of the car such as engine, doors, climate control, lights, and more."^^xsd:string ;
+    tc-ont:hasName "multi_turn_func_doc/vehicle_control"^^xsd:string .
+
+tc-r:serverMetadata.multi_turn_func_doc%2Fweb_search a tc-ont:Metadata ;
+    tc-ont:hasDescription "This tool belongs to the Web Search API category. It provides functions to search the web and browse search results."^^xsd:string ;
+    tc-ont:hasName "multi_turn_func_doc/web_search"^^xsd:string .
+

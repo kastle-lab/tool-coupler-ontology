@@ -1,0 +1,739 @@
+@prefix tc-ont: <https://kastle-lab.github.io/tool-coupler/lod/ontology#> .
+@prefix tc-r: <https://kastle-lab.github.io/tool-coupler/lod/resource#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+tc-r:output.multi_turn_func_doc%2Fmemory_vector.archival_memory_retrieve.sha256%3Afb25d1844288e32b1cf158f6b455d7e1ab97993200b5ec89f3533451a84cbd26.results.Output a tc-ont:Output,
+        tc-ont:Parameter ;
+    tc-ont:containsElement tc-r:element.multi_turn_func_doc%2Fmemory_vector.archival_memory_retrieve.sha256%3Afb25d1844288e32b1cf158f6b455d7e1ab97993200b5ec89f3533451a84cbd26.results.Output.results.id,
+        tc-r:element.multi_turn_func_doc%2Fmemory_vector.archival_memory_retrieve.sha256%3Afb25d1844288e32b1cf158f6b455d7e1ab97993200b5ec89f3533451a84cbd26.results.Output.results.similarity_score,
+        tc-r:element.multi_turn_func_doc%2Fmemory_vector.archival_memory_retrieve.sha256%3Afb25d1844288e32b1cf158f6b455d7e1ab97993200b5ec89f3533451a84cbd26.results.Output.results.text .
+
+tc-r:output.multi_turn_func_doc%2Fmemory_vector.archival_memory_retrieve_all.sha256%3A53466009031bba01fdbf90c280bc8df7a527d7cdc332bae2a16782561aa068ad.results.Output a tc-ont:Output,
+        tc-ont:Parameter ;
+    tc-ont:containsElement tc-r:element.multi_turn_func_doc%2Fmemory_vector.archival_memory_retrieve_all.sha256%3A53466009031bba01fdbf90c280bc8df7a527d7cdc332bae2a16782561aa068ad.results.Output.results.id,
+        tc-r:element.multi_turn_func_doc%2Fmemory_vector.archival_memory_retrieve_all.sha256%3A53466009031bba01fdbf90c280bc8df7a527d7cdc332bae2a16782561aa068ad.results.Output.results.text .
+
+tc-r:output.multi_turn_func_doc%2Fmemory_vector.core_memory_retrieve.sha256%3A60207e69d30fef9049077750a329c9f5637fd5cae3694c21749a7217dde8a82c.results.Output a tc-ont:Output,
+        tc-ont:Parameter ;
+    tc-ont:containsElement tc-r:element.multi_turn_func_doc%2Fmemory_vector.core_memory_retrieve.sha256%3A60207e69d30fef9049077750a329c9f5637fd5cae3694c21749a7217dde8a82c.results.Output.results.id,
+        tc-r:element.multi_turn_func_doc%2Fmemory_vector.core_memory_retrieve.sha256%3A60207e69d30fef9049077750a329c9f5637fd5cae3694c21749a7217dde8a82c.results.Output.results.similarity_score,
+        tc-r:element.multi_turn_func_doc%2Fmemory_vector.core_memory_retrieve.sha256%3A60207e69d30fef9049077750a329c9f5637fd5cae3694c21749a7217dde8a82c.results.Output.results.text .
+
+tc-r:output.multi_turn_func_doc%2Fmemory_vector.core_memory_retrieve_all.sha256%3A85e2b7b3168a0416cc2dc9e61a5d4a97edf0f8aff7376a6bf3eeb6f0bda42fde.results.Output a tc-ont:Output,
+        tc-ont:Parameter ;
+    tc-ont:containsElement tc-r:element.multi_turn_func_doc%2Fmemory_vector.core_memory_retrieve_all.sha256%3A85e2b7b3168a0416cc2dc9e61a5d4a97edf0f8aff7376a6bf3eeb6f0bda42fde.results.Output.results.id,
+        tc-r:element.multi_turn_func_doc%2Fmemory_vector.core_memory_retrieve_all.sha256%3A85e2b7b3168a0416cc2dc9e61a5d4a97edf0f8aff7376a6bf3eeb6f0bda42fde.results.Output.results.text .
+
+tc-r:output.multi_turn_func_doc%2Fmessage_api.get_message_stats.sha256%3A8b2144332a5662c04e2db900b5f8a054572de8fd78d59e3494c4c149b8297391.stats.Output a tc-ont:Output,
+        tc-ont:Parameter ;
+    tc-ont:containsElement tc-r:element.multi_turn_func_doc%2Fmessage_api.get_message_stats.sha256%3A8b2144332a5662c04e2db900b5f8a054572de8fd78d59e3494c4c149b8297391.stats.Output.stats.received_count,
+        tc-r:element.multi_turn_func_doc%2Fmessage_api.get_message_stats.sha256%3A8b2144332a5662c04e2db900b5f8a054572de8fd78d59e3494c4c149b8297391.stats.Output.stats.total_contacts .
+
+tc-r:output.multi_turn_func_doc%2Fmessage_api.search_messages.sha256%3Aa9fb816615bba9942e9591e2dfe2a7f4c9a17376230e941e3892244665c5d2be.results.Output a tc-ont:Output,
+        tc-ont:Parameter ;
+    tc-ont:containsElement tc-r:element.multi_turn_func_doc%2Fmessage_api.search_messages.sha256%3Aa9fb816615bba9942e9591e2dfe2a7f4c9a17376230e941e3892244665c5d2be.results.Output.results.message,
+        tc-r:element.multi_turn_func_doc%2Fmessage_api.search_messages.sha256%3Aa9fb816615bba9942e9591e2dfe2a7f4c9a17376230e941e3892244665c5d2be.results.Output.results.receiver_id .
+
+tc-r:output.multi_turn_func_doc%2Fposting_api.get_tweet_comments.sha256%3Ad12f23ce1fc8221849e309049c4f6aabd9ffb4510259eb4b5ad4712dd73b2c23.comments.Output a tc-ont:Output,
+        tc-ont:Parameter ;
+    tc-ont:containsElement tc-r:element.multi_turn_func_doc%2Fposting_api.get_tweet_comments.sha256%3Ad12f23ce1fc8221849e309049c4f6aabd9ffb4510259eb4b5ad4712dd73b2c23.comments.Output.comments.content,
+        tc-r:element.multi_turn_func_doc%2Fposting_api.get_tweet_comments.sha256%3Ad12f23ce1fc8221849e309049c4f6aabd9ffb4510259eb4b5ad4712dd73b2c23.comments.Output.comments.username .
+
+tc-r:output.multi_turn_func_doc%2Fposting_api.get_user_tweets.sha256%3Aaea6994a1ac0c3fb6eb5ca55a4bdc77b155fa8a277d4f1863b622f8da1fc01c4.user_tweets.Output a tc-ont:Output,
+        tc-ont:Parameter ;
+    tc-ont:containsElement tc-r:element.multi_turn_func_doc%2Fposting_api.get_user_tweets.sha256%3Aaea6994a1ac0c3fb6eb5ca55a4bdc77b155fa8a277d4f1863b622f8da1fc01c4.user_tweets.Output.user_tweets.content,
+        tc-r:element.multi_turn_func_doc%2Fposting_api.get_user_tweets.sha256%3Aaea6994a1ac0c3fb6eb5ca55a4bdc77b155fa8a277d4f1863b622f8da1fc01c4.user_tweets.Output.user_tweets.id,
+        tc-r:element.multi_turn_func_doc%2Fposting_api.get_user_tweets.sha256%3Aaea6994a1ac0c3fb6eb5ca55a4bdc77b155fa8a277d4f1863b622f8da1fc01c4.user_tweets.Output.user_tweets.mentions,
+        tc-r:element.multi_turn_func_doc%2Fposting_api.get_user_tweets.sha256%3Aaea6994a1ac0c3fb6eb5ca55a4bdc77b155fa8a277d4f1863b622f8da1fc01c4.user_tweets.Output.user_tweets.tags,
+        tc-r:element.multi_turn_func_doc%2Fposting_api.get_user_tweets.sha256%3Aaea6994a1ac0c3fb6eb5ca55a4bdc77b155fa8a277d4f1863b622f8da1fc01c4.user_tweets.Output.user_tweets.username .
+
+tc-r:output.multi_turn_func_doc%2Fposting_api.search_tweets.sha256%3A2424e90780ad1f8555dc2e55358a1d35fbfd8a42a0d0e5fc5c1f36efd272307b.matching_tweets.Output a tc-ont:Output,
+        tc-ont:Parameter ;
+    tc-ont:containsElement tc-r:element.multi_turn_func_doc%2Fposting_api.search_tweets.sha256%3A2424e90780ad1f8555dc2e55358a1d35fbfd8a42a0d0e5fc5c1f36efd272307b.matching_tweets.Output.matching_tweets.content,
+        tc-r:element.multi_turn_func_doc%2Fposting_api.search_tweets.sha256%3A2424e90780ad1f8555dc2e55358a1d35fbfd8a42a0d0e5fc5c1f36efd272307b.matching_tweets.Output.matching_tweets.id,
+        tc-r:element.multi_turn_func_doc%2Fposting_api.search_tweets.sha256%3A2424e90780ad1f8555dc2e55358a1d35fbfd8a42a0d0e5fc5c1f36efd272307b.matching_tweets.Output.matching_tweets.mentions,
+        tc-r:element.multi_turn_func_doc%2Fposting_api.search_tweets.sha256%3A2424e90780ad1f8555dc2e55358a1d35fbfd8a42a0d0e5fc5c1f36efd272307b.matching_tweets.Output.matching_tweets.tags,
+        tc-r:element.multi_turn_func_doc%2Fposting_api.search_tweets.sha256%3A2424e90780ad1f8555dc2e55358a1d35fbfd8a42a0d0e5fc5c1f36efd272307b.matching_tweets.Output.matching_tweets.username .
+
+tc-r:output.multi_turn_func_doc%2Ftrading_bot.get_transaction_history.sha256%3Acafd6ac458f82a46713f9e1c2c934fb06e8b532cba2c033a567d0f9da0ce1f6e.transaction_history.Output a tc-ont:Output,
+        tc-ont:Parameter ;
+    tc-ont:containsElement tc-r:element.multi_turn_func_doc%2Ftrading_bot.get_transaction_history.sha256%3Acafd6ac458f82a46713f9e1c2c934fb06e8b532cba2c033a567d0f9da0ce1f6e.transaction_history.Output.transaction_history.amount,
+        tc-r:element.multi_turn_func_doc%2Ftrading_bot.get_transaction_history.sha256%3Acafd6ac458f82a46713f9e1c2c934fb06e8b532cba2c033a567d0f9da0ce1f6e.transaction_history.Output.transaction_history.timestamp,
+        tc-r:element.multi_turn_func_doc%2Ftrading_bot.get_transaction_history.sha256%3Acafd6ac458f82a46713f9e1c2c934fb06e8b532cba2c033a567d0f9da0ce1f6e.transaction_history.Output.transaction_history.type .
+
+tc-r:output.multi_turn_func_doc%2Ftravel_booking.book_flight.sha256%3A68d89fd9d355e3de7332d9adb1cac4c22b08d7e4901b6713f8d46158986d96cf.booking_history.Output a tc-ont:Output,
+        tc-ont:Parameter ;
+    tc-ont:containsElement tc-r:element.multi_turn_func_doc%2Ftravel_booking.book_flight.sha256%3A68d89fd9d355e3de7332d9adb1cac4c22b08d7e4901b6713f8d46158986d96cf.booking_history.Output.booking_history.booking_id,
+        tc-r:element.multi_turn_func_doc%2Ftravel_booking.book_flight.sha256%3A68d89fd9d355e3de7332d9adb1cac4c22b08d7e4901b6713f8d46158986d96cf.booking_history.Output.booking_history.transaction_id,
+        tc-r:element.multi_turn_func_doc%2Ftravel_booking.book_flight.sha256%3A68d89fd9d355e3de7332d9adb1cac4c22b08d7e4901b6713f8d46158986d96cf.booking_history.Output.booking_history.travel_class,
+        tc-r:element.multi_turn_func_doc%2Ftravel_booking.book_flight.sha256%3A68d89fd9d355e3de7332d9adb1cac4c22b08d7e4901b6713f8d46158986d96cf.booking_history.Output.booking_history.travel_cost,
+        tc-r:element.multi_turn_func_doc%2Ftravel_booking.book_flight.sha256%3A68d89fd9d355e3de7332d9adb1cac4c22b08d7e4901b6713f8d46158986d96cf.booking_history.Output.booking_history.travel_date,
+        tc-r:element.multi_turn_func_doc%2Ftravel_booking.book_flight.sha256%3A68d89fd9d355e3de7332d9adb1cac4c22b08d7e4901b6713f8d46158986d96cf.booking_history.Output.booking_history.travel_from,
+        tc-r:element.multi_turn_func_doc%2Ftravel_booking.book_flight.sha256%3A68d89fd9d355e3de7332d9adb1cac4c22b08d7e4901b6713f8d46158986d96cf.booking_history.Output.booking_history.travel_to .
+
+tc-r:output.multi_turn_func_doc%2Ftravel_booking.get_all_credit_cards.sha256%3Afe417cf5f4b840c21a8e75dd9dfc0a46c27aea6905da0473eb075806b6e21aec.credit_card_list.Output a tc-ont:Output,
+        tc-ont:Parameter ;
+    tc-ont:containsElement tc-r:element.multi_turn_func_doc%2Ftravel_booking.get_all_credit_cards.sha256%3Afe417cf5f4b840c21a8e75dd9dfc0a46c27aea6905da0473eb075806b6e21aec.credit_card_list.Output.credit_card_list.balance,
+        tc-r:element.multi_turn_func_doc%2Ftravel_booking.get_all_credit_cards.sha256%3Afe417cf5f4b840c21a8e75dd9dfc0a46c27aea6905da0473eb075806b6e21aec.credit_card_list.Output.credit_card_list.card_number,
+        tc-r:element.multi_turn_func_doc%2Ftravel_booking.get_all_credit_cards.sha256%3Afe417cf5f4b840c21a8e75dd9dfc0a46c27aea6905da0473eb075806b6e21aec.credit_card_list.Output.credit_card_list.card_verification_value,
+        tc-r:element.multi_turn_func_doc%2Ftravel_booking.get_all_credit_cards.sha256%3Afe417cf5f4b840c21a8e75dd9dfc0a46c27aea6905da0473eb075806b6e21aec.credit_card_list.Output.credit_card_list.cardholder_name,
+        tc-r:element.multi_turn_func_doc%2Ftravel_booking.get_all_credit_cards.sha256%3Afe417cf5f4b840c21a8e75dd9dfc0a46c27aea6905da0473eb075806b6e21aec.credit_card_list.Output.credit_card_list.expiration_date .
+
+tc-r:output.multi_turn_func_doc%2Ftravel_booking.get_booking_history.sha256%3A078d87dc5704cbab0b24db38e84c4065fc381d4525de3a9ee27aaaa9f0bb04c0.booking_history.Output a tc-ont:Output,
+        tc-ont:Parameter ;
+    tc-ont:containsElement tc-r:element.multi_turn_func_doc%2Ftravel_booking.get_booking_history.sha256%3A078d87dc5704cbab0b24db38e84c4065fc381d4525de3a9ee27aaaa9f0bb04c0.booking_history.Output.booking_history.transaction_id,
+        tc-r:element.multi_turn_func_doc%2Ftravel_booking.get_booking_history.sha256%3A078d87dc5704cbab0b24db38e84c4065fc381d4525de3a9ee27aaaa9f0bb04c0.booking_history.Output.booking_history.travel_class,
+        tc-r:element.multi_turn_func_doc%2Ftravel_booking.get_booking_history.sha256%3A078d87dc5704cbab0b24db38e84c4065fc381d4525de3a9ee27aaaa9f0bb04c0.booking_history.Output.booking_history.travel_cost,
+        tc-r:element.multi_turn_func_doc%2Ftravel_booking.get_booking_history.sha256%3A078d87dc5704cbab0b24db38e84c4065fc381d4525de3a9ee27aaaa9f0bb04c0.booking_history.Output.booking_history.travel_date,
+        tc-r:element.multi_turn_func_doc%2Ftravel_booking.get_booking_history.sha256%3A078d87dc5704cbab0b24db38e84c4065fc381d4525de3a9ee27aaaa9f0bb04c0.booking_history.Output.booking_history.travel_from,
+        tc-r:element.multi_turn_func_doc%2Ftravel_booking.get_booking_history.sha256%3A078d87dc5704cbab0b24db38e84c4065fc381d4525de3a9ee27aaaa9f0bb04c0.booking_history.Output.booking_history.travel_to .
+
+tc-r:output.multi_turn_func_doc%2Ftravel_booking.retrieve_invoice.sha256%3Af48f87277a8cf44a0d70941851260508f67fa260de571e98f3e4fa7c5cea6aca.invoice.Output a tc-ont:Output,
+        tc-ont:Parameter ;
+    tc-ont:containsElement tc-r:element.multi_turn_func_doc%2Ftravel_booking.retrieve_invoice.sha256%3Af48f87277a8cf44a0d70941851260508f67fa260de571e98f3e4fa7c5cea6aca.invoice.Output.invoice.booking_id,
+        tc-r:element.multi_turn_func_doc%2Ftravel_booking.retrieve_invoice.sha256%3Af48f87277a8cf44a0d70941851260508f67fa260de571e98f3e4fa7c5cea6aca.invoice.Output.invoice.transaction_id,
+        tc-r:element.multi_turn_func_doc%2Ftravel_booking.retrieve_invoice.sha256%3Af48f87277a8cf44a0d70941851260508f67fa260de571e98f3e4fa7c5cea6aca.invoice.Output.invoice.travel_class,
+        tc-r:element.multi_turn_func_doc%2Ftravel_booking.retrieve_invoice.sha256%3Af48f87277a8cf44a0d70941851260508f67fa260de571e98f3e4fa7c5cea6aca.invoice.Output.invoice.travel_cost,
+        tc-r:element.multi_turn_func_doc%2Ftravel_booking.retrieve_invoice.sha256%3Af48f87277a8cf44a0d70941851260508f67fa260de571e98f3e4fa7c5cea6aca.invoice.Output.invoice.travel_date,
+        tc-r:element.multi_turn_func_doc%2Ftravel_booking.retrieve_invoice.sha256%3Af48f87277a8cf44a0d70941851260508f67fa260de571e98f3e4fa7c5cea6aca.invoice.Output.invoice.travel_from,
+        tc-r:element.multi_turn_func_doc%2Ftravel_booking.retrieve_invoice.sha256%3Af48f87277a8cf44a0d70941851260508f67fa260de571e98f3e4fa7c5cea6aca.invoice.Output.invoice.travel_to .
+
+tc-r:output.multi_turn_func_doc%2Fvehicle_control.check_tire_pressure.sha256%3A2cc5ee157e7a11bf94516074c098e5f51578bc026f89e0e940ce879cbd4a0757.tirePressure.Output a tc-ont:Output,
+        tc-ont:Parameter ;
+    tc-ont:containsElement tc-r:element.multi_turn_func_doc%2Fvehicle_control.check_tire_pressure.sha256%3A2cc5ee157e7a11bf94516074c098e5f51578bc026f89e0e940ce879cbd4a0757.tirePressure.Output.tirePressure.car_info,
+        tc-r:element.multi_turn_func_doc%2Fvehicle_control.check_tire_pressure.sha256%3A2cc5ee157e7a11bf94516074c098e5f51578bc026f89e0e940ce879cbd4a0757.tirePressure.Output.tirePressure.frontLeftTirePressure,
+        tc-r:element.multi_turn_func_doc%2Fvehicle_control.check_tire_pressure.sha256%3A2cc5ee157e7a11bf94516074c098e5f51578bc026f89e0e940ce879cbd4a0757.tirePressure.Output.tirePressure.frontRightTirePressure,
+        tc-r:element.multi_turn_func_doc%2Fvehicle_control.check_tire_pressure.sha256%3A2cc5ee157e7a11bf94516074c098e5f51578bc026f89e0e940ce879cbd4a0757.tirePressure.Output.tirePressure.healthy_tire_pressure,
+        tc-r:element.multi_turn_func_doc%2Fvehicle_control.check_tire_pressure.sha256%3A2cc5ee157e7a11bf94516074c098e5f51578bc026f89e0e940ce879cbd4a0757.tirePressure.Output.tirePressure.rearLeftTirePressure,
+        tc-r:element.multi_turn_func_doc%2Fvehicle_control.check_tire_pressure.sha256%3A2cc5ee157e7a11bf94516074c098e5f51578bc026f89e0e940ce879cbd4a0757.tirePressure.Output.tirePressure.rearRightTirePressure .
+
+tc-r:output.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output a tc-ont:Output,
+        tc-ont:Parameter ;
+    tc-ont:containsElement tc-r:element.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.batteryVoltage,
+        tc-r:element.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.brakePedalForce,
+        tc-r:element.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.brakePedalStatus,
+        tc-r:element.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.climateMode,
+        tc-r:element.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.currentACTemperature,
+        tc-r:element.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.doorStatus,
+        tc-r:element.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.engineState,
+        tc-r:element.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.fanSpeed,
+        tc-r:element.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.fuelLevel,
+        tc-r:element.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.headlightStatus,
+        tc-r:element.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.humidityLevel,
+        tc-r:element.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.metadata,
+        tc-r:element.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.parkingBrakeForce,
+        tc-r:element.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.parkingBrakeStatus,
+        tc-r:element.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.slopeAngle .
+
+tc-ont:Boolean a tc-ont:DataType .
+
+tc-r:element.multi_turn_func_doc%2Fmemory_vector.archival_memory_retrieve.sha256%3Afb25d1844288e32b1cf158f6b455d7e1ab97993200b5ec89f3533451a84cbd26.results.Output.results.id a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Fmemory_vector.archival_memory_retrieve.sha256%3Afb25d1844288e32b1cf158f6b455d7e1ab97993200b5ec89f3533451a84cbd26.results.Output.results.id ;
+    tc-ont:isOfDataType tc-ont:Integer .
+
+tc-r:element.multi_turn_func_doc%2Fmemory_vector.archival_memory_retrieve.sha256%3Afb25d1844288e32b1cf158f6b455d7e1ab97993200b5ec89f3533451a84cbd26.results.Output.results.similarity_score a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Fmemory_vector.archival_memory_retrieve.sha256%3Afb25d1844288e32b1cf158f6b455d7e1ab97993200b5ec89f3533451a84cbd26.results.Output.results.similarity_score ;
+    tc-ont:isOfDataType tc-ont:Float .
+
+tc-r:element.multi_turn_func_doc%2Fmemory_vector.archival_memory_retrieve.sha256%3Afb25d1844288e32b1cf158f6b455d7e1ab97993200b5ec89f3533451a84cbd26.results.Output.results.text a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Fmemory_vector.archival_memory_retrieve.sha256%3Afb25d1844288e32b1cf158f6b455d7e1ab97993200b5ec89f3533451a84cbd26.results.Output.results.text ;
+    tc-ont:isOfDataType tc-ont:String .
+
+tc-r:element.multi_turn_func_doc%2Fmemory_vector.archival_memory_retrieve_all.sha256%3A53466009031bba01fdbf90c280bc8df7a527d7cdc332bae2a16782561aa068ad.results.Output.results.id a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Fmemory_vector.archival_memory_retrieve_all.sha256%3A53466009031bba01fdbf90c280bc8df7a527d7cdc332bae2a16782561aa068ad.results.Output.results.id ;
+    tc-ont:isOfDataType tc-ont:Integer .
+
+tc-r:element.multi_turn_func_doc%2Fmemory_vector.archival_memory_retrieve_all.sha256%3A53466009031bba01fdbf90c280bc8df7a527d7cdc332bae2a16782561aa068ad.results.Output.results.text a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Fmemory_vector.archival_memory_retrieve_all.sha256%3A53466009031bba01fdbf90c280bc8df7a527d7cdc332bae2a16782561aa068ad.results.Output.results.text ;
+    tc-ont:isOfDataType tc-ont:String .
+
+tc-r:element.multi_turn_func_doc%2Fmemory_vector.core_memory_retrieve.sha256%3A60207e69d30fef9049077750a329c9f5637fd5cae3694c21749a7217dde8a82c.results.Output.results.id a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Fmemory_vector.core_memory_retrieve.sha256%3A60207e69d30fef9049077750a329c9f5637fd5cae3694c21749a7217dde8a82c.results.Output.results.id ;
+    tc-ont:isOfDataType tc-ont:Integer .
+
+tc-r:element.multi_turn_func_doc%2Fmemory_vector.core_memory_retrieve.sha256%3A60207e69d30fef9049077750a329c9f5637fd5cae3694c21749a7217dde8a82c.results.Output.results.similarity_score a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Fmemory_vector.core_memory_retrieve.sha256%3A60207e69d30fef9049077750a329c9f5637fd5cae3694c21749a7217dde8a82c.results.Output.results.similarity_score ;
+    tc-ont:isOfDataType tc-ont:Float .
+
+tc-r:element.multi_turn_func_doc%2Fmemory_vector.core_memory_retrieve.sha256%3A60207e69d30fef9049077750a329c9f5637fd5cae3694c21749a7217dde8a82c.results.Output.results.text a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Fmemory_vector.core_memory_retrieve.sha256%3A60207e69d30fef9049077750a329c9f5637fd5cae3694c21749a7217dde8a82c.results.Output.results.text ;
+    tc-ont:isOfDataType tc-ont:String .
+
+tc-r:element.multi_turn_func_doc%2Fmemory_vector.core_memory_retrieve_all.sha256%3A85e2b7b3168a0416cc2dc9e61a5d4a97edf0f8aff7376a6bf3eeb6f0bda42fde.results.Output.results.id a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Fmemory_vector.core_memory_retrieve_all.sha256%3A85e2b7b3168a0416cc2dc9e61a5d4a97edf0f8aff7376a6bf3eeb6f0bda42fde.results.Output.results.id ;
+    tc-ont:isOfDataType tc-ont:Integer .
+
+tc-r:element.multi_turn_func_doc%2Fmemory_vector.core_memory_retrieve_all.sha256%3A85e2b7b3168a0416cc2dc9e61a5d4a97edf0f8aff7376a6bf3eeb6f0bda42fde.results.Output.results.text a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Fmemory_vector.core_memory_retrieve_all.sha256%3A85e2b7b3168a0416cc2dc9e61a5d4a97edf0f8aff7376a6bf3eeb6f0bda42fde.results.Output.results.text ;
+    tc-ont:isOfDataType tc-ont:String .
+
+tc-r:element.multi_turn_func_doc%2Fmessage_api.get_message_stats.sha256%3A8b2144332a5662c04e2db900b5f8a054572de8fd78d59e3494c4c149b8297391.stats.Output.stats.received_count a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Fmessage_api.get_message_stats.sha256%3A8b2144332a5662c04e2db900b5f8a054572de8fd78d59e3494c4c149b8297391.stats.Output.stats.received_count ;
+    tc-ont:isOfDataType tc-ont:Integer .
+
+tc-r:element.multi_turn_func_doc%2Fmessage_api.get_message_stats.sha256%3A8b2144332a5662c04e2db900b5f8a054572de8fd78d59e3494c4c149b8297391.stats.Output.stats.total_contacts a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Fmessage_api.get_message_stats.sha256%3A8b2144332a5662c04e2db900b5f8a054572de8fd78d59e3494c4c149b8297391.stats.Output.stats.total_contacts ;
+    tc-ont:isOfDataType tc-ont:Integer .
+
+tc-r:element.multi_turn_func_doc%2Fmessage_api.search_messages.sha256%3Aa9fb816615bba9942e9591e2dfe2a7f4c9a17376230e941e3892244665c5d2be.results.Output.results.message a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Fmessage_api.search_messages.sha256%3Aa9fb816615bba9942e9591e2dfe2a7f4c9a17376230e941e3892244665c5d2be.results.Output.results.message ;
+    tc-ont:isOfDataType tc-ont:String .
+
+tc-r:element.multi_turn_func_doc%2Fmessage_api.search_messages.sha256%3Aa9fb816615bba9942e9591e2dfe2a7f4c9a17376230e941e3892244665c5d2be.results.Output.results.receiver_id a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Fmessage_api.search_messages.sha256%3Aa9fb816615bba9942e9591e2dfe2a7f4c9a17376230e941e3892244665c5d2be.results.Output.results.receiver_id ;
+    tc-ont:isOfDataType tc-ont:String .
+
+tc-r:element.multi_turn_func_doc%2Fposting_api.get_tweet_comments.sha256%3Ad12f23ce1fc8221849e309049c4f6aabd9ffb4510259eb4b5ad4712dd73b2c23.comments.Output.comments.content a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Fposting_api.get_tweet_comments.sha256%3Ad12f23ce1fc8221849e309049c4f6aabd9ffb4510259eb4b5ad4712dd73b2c23.comments.Output.comments.content ;
+    tc-ont:isOfDataType tc-ont:String .
+
+tc-r:element.multi_turn_func_doc%2Fposting_api.get_tweet_comments.sha256%3Ad12f23ce1fc8221849e309049c4f6aabd9ffb4510259eb4b5ad4712dd73b2c23.comments.Output.comments.username a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Fposting_api.get_tweet_comments.sha256%3Ad12f23ce1fc8221849e309049c4f6aabd9ffb4510259eb4b5ad4712dd73b2c23.comments.Output.comments.username ;
+    tc-ont:isOfDataType tc-ont:String .
+
+tc-r:element.multi_turn_func_doc%2Fposting_api.get_user_tweets.sha256%3Aaea6994a1ac0c3fb6eb5ca55a4bdc77b155fa8a277d4f1863b622f8da1fc01c4.user_tweets.Output.user_tweets.content a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Fposting_api.get_user_tweets.sha256%3Aaea6994a1ac0c3fb6eb5ca55a4bdc77b155fa8a277d4f1863b622f8da1fc01c4.user_tweets.Output.user_tweets.content ;
+    tc-ont:isOfDataType tc-ont:String .
+
+tc-r:element.multi_turn_func_doc%2Fposting_api.get_user_tweets.sha256%3Aaea6994a1ac0c3fb6eb5ca55a4bdc77b155fa8a277d4f1863b622f8da1fc01c4.user_tweets.Output.user_tweets.id a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Fposting_api.get_user_tweets.sha256%3Aaea6994a1ac0c3fb6eb5ca55a4bdc77b155fa8a277d4f1863b622f8da1fc01c4.user_tweets.Output.user_tweets.id ;
+    tc-ont:isOfDataType tc-ont:Integer .
+
+tc-r:element.multi_turn_func_doc%2Fposting_api.get_user_tweets.sha256%3Aaea6994a1ac0c3fb6eb5ca55a4bdc77b155fa8a277d4f1863b622f8da1fc01c4.user_tweets.Output.user_tweets.mentions a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Fposting_api.get_user_tweets.sha256%3Aaea6994a1ac0c3fb6eb5ca55a4bdc77b155fa8a277d4f1863b622f8da1fc01c4.user_tweets.Output.user_tweets.mentions ;
+    tc-ont:isOfDataType tc-ont:Array .
+
+tc-r:element.multi_turn_func_doc%2Fposting_api.get_user_tweets.sha256%3Aaea6994a1ac0c3fb6eb5ca55a4bdc77b155fa8a277d4f1863b622f8da1fc01c4.user_tweets.Output.user_tweets.tags a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Fposting_api.get_user_tweets.sha256%3Aaea6994a1ac0c3fb6eb5ca55a4bdc77b155fa8a277d4f1863b622f8da1fc01c4.user_tweets.Output.user_tweets.tags ;
+    tc-ont:isOfDataType tc-ont:Array .
+
+tc-r:element.multi_turn_func_doc%2Fposting_api.get_user_tweets.sha256%3Aaea6994a1ac0c3fb6eb5ca55a4bdc77b155fa8a277d4f1863b622f8da1fc01c4.user_tweets.Output.user_tweets.username a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Fposting_api.get_user_tweets.sha256%3Aaea6994a1ac0c3fb6eb5ca55a4bdc77b155fa8a277d4f1863b622f8da1fc01c4.user_tweets.Output.user_tweets.username ;
+    tc-ont:isOfDataType tc-ont:String .
+
+tc-r:element.multi_turn_func_doc%2Fposting_api.search_tweets.sha256%3A2424e90780ad1f8555dc2e55358a1d35fbfd8a42a0d0e5fc5c1f36efd272307b.matching_tweets.Output.matching_tweets.content a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Fposting_api.search_tweets.sha256%3A2424e90780ad1f8555dc2e55358a1d35fbfd8a42a0d0e5fc5c1f36efd272307b.matching_tweets.Output.matching_tweets.content ;
+    tc-ont:isOfDataType tc-ont:String .
+
+tc-r:element.multi_turn_func_doc%2Fposting_api.search_tweets.sha256%3A2424e90780ad1f8555dc2e55358a1d35fbfd8a42a0d0e5fc5c1f36efd272307b.matching_tweets.Output.matching_tweets.id a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Fposting_api.search_tweets.sha256%3A2424e90780ad1f8555dc2e55358a1d35fbfd8a42a0d0e5fc5c1f36efd272307b.matching_tweets.Output.matching_tweets.id ;
+    tc-ont:isOfDataType tc-ont:Integer .
+
+tc-r:element.multi_turn_func_doc%2Fposting_api.search_tweets.sha256%3A2424e90780ad1f8555dc2e55358a1d35fbfd8a42a0d0e5fc5c1f36efd272307b.matching_tweets.Output.matching_tweets.mentions a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Fposting_api.search_tweets.sha256%3A2424e90780ad1f8555dc2e55358a1d35fbfd8a42a0d0e5fc5c1f36efd272307b.matching_tweets.Output.matching_tweets.mentions ;
+    tc-ont:isOfDataType tc-ont:Array .
+
+tc-r:element.multi_turn_func_doc%2Fposting_api.search_tweets.sha256%3A2424e90780ad1f8555dc2e55358a1d35fbfd8a42a0d0e5fc5c1f36efd272307b.matching_tweets.Output.matching_tweets.tags a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Fposting_api.search_tweets.sha256%3A2424e90780ad1f8555dc2e55358a1d35fbfd8a42a0d0e5fc5c1f36efd272307b.matching_tweets.Output.matching_tweets.tags ;
+    tc-ont:isOfDataType tc-ont:Array .
+
+tc-r:element.multi_turn_func_doc%2Fposting_api.search_tweets.sha256%3A2424e90780ad1f8555dc2e55358a1d35fbfd8a42a0d0e5fc5c1f36efd272307b.matching_tweets.Output.matching_tweets.username a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Fposting_api.search_tweets.sha256%3A2424e90780ad1f8555dc2e55358a1d35fbfd8a42a0d0e5fc5c1f36efd272307b.matching_tweets.Output.matching_tweets.username ;
+    tc-ont:isOfDataType tc-ont:String .
+
+tc-r:element.multi_turn_func_doc%2Ftrading_bot.get_transaction_history.sha256%3Acafd6ac458f82a46713f9e1c2c934fb06e8b532cba2c033a567d0f9da0ce1f6e.transaction_history.Output.transaction_history.amount a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Ftrading_bot.get_transaction_history.sha256%3Acafd6ac458f82a46713f9e1c2c934fb06e8b532cba2c033a567d0f9da0ce1f6e.transaction_history.Output.transaction_history.amount ;
+    tc-ont:isOfDataType tc-ont:Float .
+
+tc-r:element.multi_turn_func_doc%2Ftrading_bot.get_transaction_history.sha256%3Acafd6ac458f82a46713f9e1c2c934fb06e8b532cba2c033a567d0f9da0ce1f6e.transaction_history.Output.transaction_history.timestamp a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Ftrading_bot.get_transaction_history.sha256%3Acafd6ac458f82a46713f9e1c2c934fb06e8b532cba2c033a567d0f9da0ce1f6e.transaction_history.Output.transaction_history.timestamp ;
+    tc-ont:isOfDataType tc-ont:String .
+
+tc-r:element.multi_turn_func_doc%2Ftrading_bot.get_transaction_history.sha256%3Acafd6ac458f82a46713f9e1c2c934fb06e8b532cba2c033a567d0f9da0ce1f6e.transaction_history.Output.transaction_history.type a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Ftrading_bot.get_transaction_history.sha256%3Acafd6ac458f82a46713f9e1c2c934fb06e8b532cba2c033a567d0f9da0ce1f6e.transaction_history.Output.transaction_history.type ;
+    tc-ont:isOfDataType tc-ont:String .
+
+tc-r:element.multi_turn_func_doc%2Ftravel_booking.book_flight.sha256%3A68d89fd9d355e3de7332d9adb1cac4c22b08d7e4901b6713f8d46158986d96cf.booking_history.Output.booking_history.booking_id a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Ftravel_booking.book_flight.sha256%3A68d89fd9d355e3de7332d9adb1cac4c22b08d7e4901b6713f8d46158986d96cf.booking_history.Output.booking_history.booking_id ;
+    tc-ont:isOfDataType tc-ont:String .
+
+tc-r:element.multi_turn_func_doc%2Ftravel_booking.book_flight.sha256%3A68d89fd9d355e3de7332d9adb1cac4c22b08d7e4901b6713f8d46158986d96cf.booking_history.Output.booking_history.transaction_id a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Ftravel_booking.book_flight.sha256%3A68d89fd9d355e3de7332d9adb1cac4c22b08d7e4901b6713f8d46158986d96cf.booking_history.Output.booking_history.transaction_id ;
+    tc-ont:isOfDataType tc-ont:String .
+
+tc-r:element.multi_turn_func_doc%2Ftravel_booking.book_flight.sha256%3A68d89fd9d355e3de7332d9adb1cac4c22b08d7e4901b6713f8d46158986d96cf.booking_history.Output.booking_history.travel_class a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Ftravel_booking.book_flight.sha256%3A68d89fd9d355e3de7332d9adb1cac4c22b08d7e4901b6713f8d46158986d96cf.booking_history.Output.booking_history.travel_class ;
+    tc-ont:isOfDataType tc-ont:String .
+
+tc-r:element.multi_turn_func_doc%2Ftravel_booking.book_flight.sha256%3A68d89fd9d355e3de7332d9adb1cac4c22b08d7e4901b6713f8d46158986d96cf.booking_history.Output.booking_history.travel_cost a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Ftravel_booking.book_flight.sha256%3A68d89fd9d355e3de7332d9adb1cac4c22b08d7e4901b6713f8d46158986d96cf.booking_history.Output.booking_history.travel_cost ;
+    tc-ont:isOfDataType tc-ont:Float .
+
+tc-r:element.multi_turn_func_doc%2Ftravel_booking.book_flight.sha256%3A68d89fd9d355e3de7332d9adb1cac4c22b08d7e4901b6713f8d46158986d96cf.booking_history.Output.booking_history.travel_date a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Ftravel_booking.book_flight.sha256%3A68d89fd9d355e3de7332d9adb1cac4c22b08d7e4901b6713f8d46158986d96cf.booking_history.Output.booking_history.travel_date ;
+    tc-ont:isOfDataType tc-ont:String .
+
+tc-r:element.multi_turn_func_doc%2Ftravel_booking.book_flight.sha256%3A68d89fd9d355e3de7332d9adb1cac4c22b08d7e4901b6713f8d46158986d96cf.booking_history.Output.booking_history.travel_from a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Ftravel_booking.book_flight.sha256%3A68d89fd9d355e3de7332d9adb1cac4c22b08d7e4901b6713f8d46158986d96cf.booking_history.Output.booking_history.travel_from ;
+    tc-ont:isOfDataType tc-ont:String .
+
+tc-r:element.multi_turn_func_doc%2Ftravel_booking.book_flight.sha256%3A68d89fd9d355e3de7332d9adb1cac4c22b08d7e4901b6713f8d46158986d96cf.booking_history.Output.booking_history.travel_to a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Ftravel_booking.book_flight.sha256%3A68d89fd9d355e3de7332d9adb1cac4c22b08d7e4901b6713f8d46158986d96cf.booking_history.Output.booking_history.travel_to ;
+    tc-ont:isOfDataType tc-ont:String .
+
+tc-r:element.multi_turn_func_doc%2Ftravel_booking.get_all_credit_cards.sha256%3Afe417cf5f4b840c21a8e75dd9dfc0a46c27aea6905da0473eb075806b6e21aec.credit_card_list.Output.credit_card_list.balance a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Ftravel_booking.get_all_credit_cards.sha256%3Afe417cf5f4b840c21a8e75dd9dfc0a46c27aea6905da0473eb075806b6e21aec.credit_card_list.Output.credit_card_list.balance ;
+    tc-ont:isOfDataType tc-ont:Float .
+
+tc-r:element.multi_turn_func_doc%2Ftravel_booking.get_all_credit_cards.sha256%3Afe417cf5f4b840c21a8e75dd9dfc0a46c27aea6905da0473eb075806b6e21aec.credit_card_list.Output.credit_card_list.card_number a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Ftravel_booking.get_all_credit_cards.sha256%3Afe417cf5f4b840c21a8e75dd9dfc0a46c27aea6905da0473eb075806b6e21aec.credit_card_list.Output.credit_card_list.card_number ;
+    tc-ont:isOfDataType tc-ont:String .
+
+tc-r:element.multi_turn_func_doc%2Ftravel_booking.get_all_credit_cards.sha256%3Afe417cf5f4b840c21a8e75dd9dfc0a46c27aea6905da0473eb075806b6e21aec.credit_card_list.Output.credit_card_list.card_verification_value a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Ftravel_booking.get_all_credit_cards.sha256%3Afe417cf5f4b840c21a8e75dd9dfc0a46c27aea6905da0473eb075806b6e21aec.credit_card_list.Output.credit_card_list.card_verification_value ;
+    tc-ont:isOfDataType tc-ont:Integer .
+
+tc-r:element.multi_turn_func_doc%2Ftravel_booking.get_all_credit_cards.sha256%3Afe417cf5f4b840c21a8e75dd9dfc0a46c27aea6905da0473eb075806b6e21aec.credit_card_list.Output.credit_card_list.cardholder_name a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Ftravel_booking.get_all_credit_cards.sha256%3Afe417cf5f4b840c21a8e75dd9dfc0a46c27aea6905da0473eb075806b6e21aec.credit_card_list.Output.credit_card_list.cardholder_name ;
+    tc-ont:isOfDataType tc-ont:String .
+
+tc-r:element.multi_turn_func_doc%2Ftravel_booking.get_all_credit_cards.sha256%3Afe417cf5f4b840c21a8e75dd9dfc0a46c27aea6905da0473eb075806b6e21aec.credit_card_list.Output.credit_card_list.expiration_date a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Ftravel_booking.get_all_credit_cards.sha256%3Afe417cf5f4b840c21a8e75dd9dfc0a46c27aea6905da0473eb075806b6e21aec.credit_card_list.Output.credit_card_list.expiration_date ;
+    tc-ont:isOfDataType tc-ont:String .
+
+tc-r:element.multi_turn_func_doc%2Ftravel_booking.get_booking_history.sha256%3A078d87dc5704cbab0b24db38e84c4065fc381d4525de3a9ee27aaaa9f0bb04c0.booking_history.Output.booking_history.transaction_id a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Ftravel_booking.get_booking_history.sha256%3A078d87dc5704cbab0b24db38e84c4065fc381d4525de3a9ee27aaaa9f0bb04c0.booking_history.Output.booking_history.transaction_id ;
+    tc-ont:isOfDataType tc-ont:String .
+
+tc-r:element.multi_turn_func_doc%2Ftravel_booking.get_booking_history.sha256%3A078d87dc5704cbab0b24db38e84c4065fc381d4525de3a9ee27aaaa9f0bb04c0.booking_history.Output.booking_history.travel_class a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Ftravel_booking.get_booking_history.sha256%3A078d87dc5704cbab0b24db38e84c4065fc381d4525de3a9ee27aaaa9f0bb04c0.booking_history.Output.booking_history.travel_class ;
+    tc-ont:isOfDataType tc-ont:String .
+
+tc-r:element.multi_turn_func_doc%2Ftravel_booking.get_booking_history.sha256%3A078d87dc5704cbab0b24db38e84c4065fc381d4525de3a9ee27aaaa9f0bb04c0.booking_history.Output.booking_history.travel_cost a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Ftravel_booking.get_booking_history.sha256%3A078d87dc5704cbab0b24db38e84c4065fc381d4525de3a9ee27aaaa9f0bb04c0.booking_history.Output.booking_history.travel_cost ;
+    tc-ont:isOfDataType tc-ont:Float .
+
+tc-r:element.multi_turn_func_doc%2Ftravel_booking.get_booking_history.sha256%3A078d87dc5704cbab0b24db38e84c4065fc381d4525de3a9ee27aaaa9f0bb04c0.booking_history.Output.booking_history.travel_date a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Ftravel_booking.get_booking_history.sha256%3A078d87dc5704cbab0b24db38e84c4065fc381d4525de3a9ee27aaaa9f0bb04c0.booking_history.Output.booking_history.travel_date ;
+    tc-ont:isOfDataType tc-ont:String .
+
+tc-r:element.multi_turn_func_doc%2Ftravel_booking.get_booking_history.sha256%3A078d87dc5704cbab0b24db38e84c4065fc381d4525de3a9ee27aaaa9f0bb04c0.booking_history.Output.booking_history.travel_from a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Ftravel_booking.get_booking_history.sha256%3A078d87dc5704cbab0b24db38e84c4065fc381d4525de3a9ee27aaaa9f0bb04c0.booking_history.Output.booking_history.travel_from ;
+    tc-ont:isOfDataType tc-ont:String .
+
+tc-r:element.multi_turn_func_doc%2Ftravel_booking.get_booking_history.sha256%3A078d87dc5704cbab0b24db38e84c4065fc381d4525de3a9ee27aaaa9f0bb04c0.booking_history.Output.booking_history.travel_to a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Ftravel_booking.get_booking_history.sha256%3A078d87dc5704cbab0b24db38e84c4065fc381d4525de3a9ee27aaaa9f0bb04c0.booking_history.Output.booking_history.travel_to ;
+    tc-ont:isOfDataType tc-ont:String .
+
+tc-r:element.multi_turn_func_doc%2Ftravel_booking.retrieve_invoice.sha256%3Af48f87277a8cf44a0d70941851260508f67fa260de571e98f3e4fa7c5cea6aca.invoice.Output.invoice.booking_id a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Ftravel_booking.retrieve_invoice.sha256%3Af48f87277a8cf44a0d70941851260508f67fa260de571e98f3e4fa7c5cea6aca.invoice.Output.invoice.booking_id ;
+    tc-ont:isOfDataType tc-ont:String .
+
+tc-r:element.multi_turn_func_doc%2Ftravel_booking.retrieve_invoice.sha256%3Af48f87277a8cf44a0d70941851260508f67fa260de571e98f3e4fa7c5cea6aca.invoice.Output.invoice.transaction_id a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Ftravel_booking.retrieve_invoice.sha256%3Af48f87277a8cf44a0d70941851260508f67fa260de571e98f3e4fa7c5cea6aca.invoice.Output.invoice.transaction_id ;
+    tc-ont:isOfDataType tc-ont:String .
+
+tc-r:element.multi_turn_func_doc%2Ftravel_booking.retrieve_invoice.sha256%3Af48f87277a8cf44a0d70941851260508f67fa260de571e98f3e4fa7c5cea6aca.invoice.Output.invoice.travel_class a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Ftravel_booking.retrieve_invoice.sha256%3Af48f87277a8cf44a0d70941851260508f67fa260de571e98f3e4fa7c5cea6aca.invoice.Output.invoice.travel_class ;
+    tc-ont:isOfDataType tc-ont:String .
+
+tc-r:element.multi_turn_func_doc%2Ftravel_booking.retrieve_invoice.sha256%3Af48f87277a8cf44a0d70941851260508f67fa260de571e98f3e4fa7c5cea6aca.invoice.Output.invoice.travel_cost a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Ftravel_booking.retrieve_invoice.sha256%3Af48f87277a8cf44a0d70941851260508f67fa260de571e98f3e4fa7c5cea6aca.invoice.Output.invoice.travel_cost ;
+    tc-ont:isOfDataType tc-ont:Float .
+
+tc-r:element.multi_turn_func_doc%2Ftravel_booking.retrieve_invoice.sha256%3Af48f87277a8cf44a0d70941851260508f67fa260de571e98f3e4fa7c5cea6aca.invoice.Output.invoice.travel_date a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Ftravel_booking.retrieve_invoice.sha256%3Af48f87277a8cf44a0d70941851260508f67fa260de571e98f3e4fa7c5cea6aca.invoice.Output.invoice.travel_date ;
+    tc-ont:isOfDataType tc-ont:String .
+
+tc-r:element.multi_turn_func_doc%2Ftravel_booking.retrieve_invoice.sha256%3Af48f87277a8cf44a0d70941851260508f67fa260de571e98f3e4fa7c5cea6aca.invoice.Output.invoice.travel_from a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Ftravel_booking.retrieve_invoice.sha256%3Af48f87277a8cf44a0d70941851260508f67fa260de571e98f3e4fa7c5cea6aca.invoice.Output.invoice.travel_from ;
+    tc-ont:isOfDataType tc-ont:String .
+
+tc-r:element.multi_turn_func_doc%2Ftravel_booking.retrieve_invoice.sha256%3Af48f87277a8cf44a0d70941851260508f67fa260de571e98f3e4fa7c5cea6aca.invoice.Output.invoice.travel_to a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Ftravel_booking.retrieve_invoice.sha256%3Af48f87277a8cf44a0d70941851260508f67fa260de571e98f3e4fa7c5cea6aca.invoice.Output.invoice.travel_to ;
+    tc-ont:isOfDataType tc-ont:String .
+
+tc-r:element.multi_turn_func_doc%2Fvehicle_control.check_tire_pressure.sha256%3A2cc5ee157e7a11bf94516074c098e5f51578bc026f89e0e940ce879cbd4a0757.tirePressure.Output.tirePressure.car_info a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Fvehicle_control.check_tire_pressure.sha256%3A2cc5ee157e7a11bf94516074c098e5f51578bc026f89e0e940ce879cbd4a0757.tirePressure.Output.tirePressure.car_info ;
+    tc-ont:isOfDataType tc-ont:Object .
+
+tc-r:element.multi_turn_func_doc%2Fvehicle_control.check_tire_pressure.sha256%3A2cc5ee157e7a11bf94516074c098e5f51578bc026f89e0e940ce879cbd4a0757.tirePressure.Output.tirePressure.frontLeftTirePressure a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Fvehicle_control.check_tire_pressure.sha256%3A2cc5ee157e7a11bf94516074c098e5f51578bc026f89e0e940ce879cbd4a0757.tirePressure.Output.tirePressure.frontLeftTirePressure ;
+    tc-ont:isOfDataType tc-ont:Float .
+
+tc-r:element.multi_turn_func_doc%2Fvehicle_control.check_tire_pressure.sha256%3A2cc5ee157e7a11bf94516074c098e5f51578bc026f89e0e940ce879cbd4a0757.tirePressure.Output.tirePressure.frontRightTirePressure a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Fvehicle_control.check_tire_pressure.sha256%3A2cc5ee157e7a11bf94516074c098e5f51578bc026f89e0e940ce879cbd4a0757.tirePressure.Output.tirePressure.frontRightTirePressure ;
+    tc-ont:isOfDataType tc-ont:Float .
+
+tc-r:element.multi_turn_func_doc%2Fvehicle_control.check_tire_pressure.sha256%3A2cc5ee157e7a11bf94516074c098e5f51578bc026f89e0e940ce879cbd4a0757.tirePressure.Output.tirePressure.healthy_tire_pressure a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Fvehicle_control.check_tire_pressure.sha256%3A2cc5ee157e7a11bf94516074c098e5f51578bc026f89e0e940ce879cbd4a0757.tirePressure.Output.tirePressure.healthy_tire_pressure ;
+    tc-ont:isOfDataType tc-ont:Boolean .
+
+tc-r:element.multi_turn_func_doc%2Fvehicle_control.check_tire_pressure.sha256%3A2cc5ee157e7a11bf94516074c098e5f51578bc026f89e0e940ce879cbd4a0757.tirePressure.Output.tirePressure.rearLeftTirePressure a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Fvehicle_control.check_tire_pressure.sha256%3A2cc5ee157e7a11bf94516074c098e5f51578bc026f89e0e940ce879cbd4a0757.tirePressure.Output.tirePressure.rearLeftTirePressure ;
+    tc-ont:isOfDataType tc-ont:Float .
+
+tc-r:element.multi_turn_func_doc%2Fvehicle_control.check_tire_pressure.sha256%3A2cc5ee157e7a11bf94516074c098e5f51578bc026f89e0e940ce879cbd4a0757.tirePressure.Output.tirePressure.rearRightTirePressure a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Fvehicle_control.check_tire_pressure.sha256%3A2cc5ee157e7a11bf94516074c098e5f51578bc026f89e0e940ce879cbd4a0757.tirePressure.Output.tirePressure.rearRightTirePressure ;
+    tc-ont:isOfDataType tc-ont:Float .
+
+tc-r:element.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.batteryVoltage a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.batteryVoltage ;
+    tc-ont:isOfDataType tc-ont:Float .
+
+tc-r:element.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.brakePedalForce a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.brakePedalForce ;
+    tc-ont:isOfDataType tc-ont:Float .
+
+tc-r:element.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.brakePedalStatus a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.brakePedalStatus ;
+    tc-ont:isOfDataType tc-ont:String .
+
+tc-r:element.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.climateMode a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.climateMode ;
+    tc-ont:isOfDataType tc-ont:String .
+
+tc-r:element.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.currentACTemperature a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.currentACTemperature ;
+    tc-ont:isOfDataType tc-ont:Float .
+
+tc-r:element.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.doorStatus a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.doorStatus ;
+    tc-ont:isOfDataType tc-ont:Object .
+
+tc-r:element.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.engineState a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.engineState ;
+    tc-ont:isOfDataType tc-ont:String .
+
+tc-r:element.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.fanSpeed a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.fanSpeed ;
+    tc-ont:isOfDataType tc-ont:Integer .
+
+tc-r:element.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.fuelLevel a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.fuelLevel ;
+    tc-ont:isOfDataType tc-ont:Float .
+
+tc-r:element.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.headlightStatus a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.headlightStatus ;
+    tc-ont:isOfDataType tc-ont:String .
+
+tc-r:element.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.humidityLevel a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.humidityLevel ;
+    tc-ont:isOfDataType tc-ont:Float .
+
+tc-r:element.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.metadata a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.metadata ;
+    tc-ont:isOfDataType tc-ont:String .
+
+tc-r:element.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.parkingBrakeForce a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.parkingBrakeForce ;
+    tc-ont:isOfDataType tc-ont:Float .
+
+tc-r:element.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.parkingBrakeStatus a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.parkingBrakeStatus ;
+    tc-ont:isOfDataType tc-ont:String .
+
+tc-r:element.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.slopeAngle a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.slopeAngle ;
+    tc-ont:isOfDataType tc-ont:Float .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Fmemory_vector.archival_memory_retrieve.sha256%3Afb25d1844288e32b1cf158f6b455d7e1ab97993200b5ec89f3533451a84cbd26.results.Output.results.id a tc-ont:Metadata ;
+    tc-ont:hasDescription "The ID of the entry."^^xsd:string ;
+    tc-ont:hasName "id"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Fmemory_vector.archival_memory_retrieve.sha256%3Afb25d1844288e32b1cf158f6b455d7e1ab97993200b5ec89f3533451a84cbd26.results.Output.results.similarity_score a tc-ont:Metadata ;
+    tc-ont:hasDescription "The similarity score of the entry with respect to the query."^^xsd:string ;
+    tc-ont:hasName "similarity_score"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Fmemory_vector.archival_memory_retrieve.sha256%3Afb25d1844288e32b1cf158f6b455d7e1ab97993200b5ec89f3533451a84cbd26.results.Output.results.text a tc-ont:Metadata ;
+    tc-ont:hasDescription "The text of the entry."^^xsd:string ;
+    tc-ont:hasName "text"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Fmemory_vector.archival_memory_retrieve_all.sha256%3A53466009031bba01fdbf90c280bc8df7a527d7cdc332bae2a16782561aa068ad.results.Output.results.id a tc-ont:Metadata ;
+    tc-ont:hasDescription "The ID of the entry."^^xsd:string ;
+    tc-ont:hasName "id"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Fmemory_vector.archival_memory_retrieve_all.sha256%3A53466009031bba01fdbf90c280bc8df7a527d7cdc332bae2a16782561aa068ad.results.Output.results.text a tc-ont:Metadata ;
+    tc-ont:hasDescription "The text of the entry."^^xsd:string ;
+    tc-ont:hasName "text"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Fmemory_vector.core_memory_retrieve.sha256%3A60207e69d30fef9049077750a329c9f5637fd5cae3694c21749a7217dde8a82c.results.Output.results.id a tc-ont:Metadata ;
+    tc-ont:hasDescription "The ID of the entry."^^xsd:string ;
+    tc-ont:hasName "id"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Fmemory_vector.core_memory_retrieve.sha256%3A60207e69d30fef9049077750a329c9f5637fd5cae3694c21749a7217dde8a82c.results.Output.results.similarity_score a tc-ont:Metadata ;
+    tc-ont:hasDescription "The similarity score of the entry with respect to the query."^^xsd:string ;
+    tc-ont:hasName "similarity_score"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Fmemory_vector.core_memory_retrieve.sha256%3A60207e69d30fef9049077750a329c9f5637fd5cae3694c21749a7217dde8a82c.results.Output.results.text a tc-ont:Metadata ;
+    tc-ont:hasDescription "The text of the entry."^^xsd:string ;
+    tc-ont:hasName "text"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Fmemory_vector.core_memory_retrieve_all.sha256%3A85e2b7b3168a0416cc2dc9e61a5d4a97edf0f8aff7376a6bf3eeb6f0bda42fde.results.Output.results.id a tc-ont:Metadata ;
+    tc-ont:hasDescription "The ID of the entry."^^xsd:string ;
+    tc-ont:hasName "id"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Fmemory_vector.core_memory_retrieve_all.sha256%3A85e2b7b3168a0416cc2dc9e61a5d4a97edf0f8aff7376a6bf3eeb6f0bda42fde.results.Output.results.text a tc-ont:Metadata ;
+    tc-ont:hasDescription "The text of the entry."^^xsd:string ;
+    tc-ont:hasName "text"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Fmessage_api.get_message_stats.sha256%3A8b2144332a5662c04e2db900b5f8a054572de8fd78d59e3494c4c149b8297391.stats.Output.stats.received_count a tc-ont:Metadata ;
+    tc-ont:hasDescription "Number of messages received by the current user."^^xsd:string ;
+    tc-ont:hasName "received_count"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Fmessage_api.get_message_stats.sha256%3A8b2144332a5662c04e2db900b5f8a054572de8fd78d59e3494c4c149b8297391.stats.Output.stats.total_contacts a tc-ont:Metadata ;
+    tc-ont:hasDescription "Total number of contacts the user has interacted with."^^xsd:string ;
+    tc-ont:hasName "total_contacts"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Fmessage_api.search_messages.sha256%3Aa9fb816615bba9942e9591e2dfe2a7f4c9a17376230e941e3892244665c5d2be.results.Output.results.message a tc-ont:Metadata ;
+    tc-ont:hasDescription "The message containing the keyword."^^xsd:string ;
+    tc-ont:hasName "message"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Fmessage_api.search_messages.sha256%3Aa9fb816615bba9942e9591e2dfe2a7f4c9a17376230e941e3892244665c5d2be.results.Output.results.receiver_id a tc-ont:Metadata ;
+    tc-ont:hasDescription "User ID of the receiver of the message."^^xsd:string ;
+    tc-ont:hasName "receiver_id"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Fposting_api.get_tweet_comments.sha256%3Ad12f23ce1fc8221849e309049c4f6aabd9ffb4510259eb4b5ad4712dd73b2c23.comments.Output.comments.content a tc-ont:Metadata ;
+    tc-ont:hasDescription "Content of the comment."^^xsd:string ;
+    tc-ont:hasName "content"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Fposting_api.get_tweet_comments.sha256%3Ad12f23ce1fc8221849e309049c4f6aabd9ffb4510259eb4b5ad4712dd73b2c23.comments.Output.comments.username a tc-ont:Metadata ;
+    tc-ont:hasDescription "Username of the commenter."^^xsd:string ;
+    tc-ont:hasName "username"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Fposting_api.get_user_tweets.sha256%3Aaea6994a1ac0c3fb6eb5ca55a4bdc77b155fa8a277d4f1863b622f8da1fc01c4.user_tweets.Output.user_tweets.content a tc-ont:Metadata ;
+    tc-ont:hasDescription "Content of the tweet."^^xsd:string ;
+    tc-ont:hasName "content"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Fposting_api.get_user_tweets.sha256%3Aaea6994a1ac0c3fb6eb5ca55a4bdc77b155fa8a277d4f1863b622f8da1fc01c4.user_tweets.Output.user_tweets.id a tc-ont:Metadata ;
+    tc-ont:hasDescription "ID of the retrieved tweet."^^xsd:string ;
+    tc-ont:hasName "id"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Fposting_api.get_user_tweets.sha256%3Aaea6994a1ac0c3fb6eb5ca55a4bdc77b155fa8a277d4f1863b622f8da1fc01c4.user_tweets.Output.user_tweets.mentions a tc-ont:Metadata ;
+    tc-ont:hasDescription "List of users mentioned in the tweet."^^xsd:string ;
+    tc-ont:hasName "mentions"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Fposting_api.get_user_tweets.sha256%3Aaea6994a1ac0c3fb6eb5ca55a4bdc77b155fa8a277d4f1863b622f8da1fc01c4.user_tweets.Output.user_tweets.tags a tc-ont:Metadata ;
+    tc-ont:hasDescription "List of tags associated with the tweet."^^xsd:string ;
+    tc-ont:hasName "tags"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Fposting_api.get_user_tweets.sha256%3Aaea6994a1ac0c3fb6eb5ca55a4bdc77b155fa8a277d4f1863b622f8da1fc01c4.user_tweets.Output.user_tweets.username a tc-ont:Metadata ;
+    tc-ont:hasDescription "Username of the tweet's author."^^xsd:string ;
+    tc-ont:hasName "username"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Fposting_api.search_tweets.sha256%3A2424e90780ad1f8555dc2e55358a1d35fbfd8a42a0d0e5fc5c1f36efd272307b.matching_tweets.Output.matching_tweets.content a tc-ont:Metadata ;
+    tc-ont:hasDescription "Content of the tweet."^^xsd:string ;
+    tc-ont:hasName "content"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Fposting_api.search_tweets.sha256%3A2424e90780ad1f8555dc2e55358a1d35fbfd8a42a0d0e5fc5c1f36efd272307b.matching_tweets.Output.matching_tweets.id a tc-ont:Metadata ;
+    tc-ont:hasDescription "ID of the retrieved tweet."^^xsd:string ;
+    tc-ont:hasName "id"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Fposting_api.search_tweets.sha256%3A2424e90780ad1f8555dc2e55358a1d35fbfd8a42a0d0e5fc5c1f36efd272307b.matching_tweets.Output.matching_tweets.mentions a tc-ont:Metadata ;
+    tc-ont:hasDescription "List of users mentioned in the tweet."^^xsd:string ;
+    tc-ont:hasName "mentions"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Fposting_api.search_tweets.sha256%3A2424e90780ad1f8555dc2e55358a1d35fbfd8a42a0d0e5fc5c1f36efd272307b.matching_tweets.Output.matching_tweets.tags a tc-ont:Metadata ;
+    tc-ont:hasDescription "List of tags associated with the tweet."^^xsd:string ;
+    tc-ont:hasName "tags"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Fposting_api.search_tweets.sha256%3A2424e90780ad1f8555dc2e55358a1d35fbfd8a42a0d0e5fc5c1f36efd272307b.matching_tweets.Output.matching_tweets.username a tc-ont:Metadata ;
+    tc-ont:hasDescription "Username of the tweet's author."^^xsd:string ;
+    tc-ont:hasName "username"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Ftrading_bot.get_transaction_history.sha256%3Acafd6ac458f82a46713f9e1c2c934fb06e8b532cba2c033a567d0f9da0ce1f6e.transaction_history.Output.transaction_history.amount a tc-ont:Metadata ;
+    tc-ont:hasDescription "Amount involved in the transaction."^^xsd:string ;
+    tc-ont:hasName "amount"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Ftrading_bot.get_transaction_history.sha256%3Acafd6ac458f82a46713f9e1c2c934fb06e8b532cba2c033a567d0f9da0ce1f6e.transaction_history.Output.transaction_history.timestamp a tc-ont:Metadata ;
+    tc-ont:hasDescription "Timestamp of the transaction, formatted as 'YYYY-MM-DD HH:MM:SS'."^^xsd:string ;
+    tc-ont:hasName "timestamp"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Ftrading_bot.get_transaction_history.sha256%3Acafd6ac458f82a46713f9e1c2c934fb06e8b532cba2c033a567d0f9da0ce1f6e.transaction_history.Output.transaction_history.type a tc-ont:Metadata ;
+    tc-ont:hasDescription "Type of transaction. [Enum]: [\"deposit\", \"withdrawal\"]"^^xsd:string ;
+    tc-ont:hasName "type"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Ftravel_booking.book_flight.sha256%3A68d89fd9d355e3de7332d9adb1cac4c22b08d7e4901b6713f8d46158986d96cf.booking_history.Output.booking_history.booking_id a tc-ont:Metadata ;
+    tc-ont:hasDescription "The ID of the booking"^^xsd:string ;
+    tc-ont:hasName "booking_id"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Ftravel_booking.book_flight.sha256%3A68d89fd9d355e3de7332d9adb1cac4c22b08d7e4901b6713f8d46158986d96cf.booking_history.Output.booking_history.transaction_id a tc-ont:Metadata ;
+    tc-ont:hasDescription "The ID of the transaction"^^xsd:string ;
+    tc-ont:hasName "transaction_id"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Ftravel_booking.book_flight.sha256%3A68d89fd9d355e3de7332d9adb1cac4c22b08d7e4901b6713f8d46158986d96cf.booking_history.Output.booking_history.travel_class a tc-ont:Metadata ;
+    tc-ont:hasDescription "The class of the travel"^^xsd:string ;
+    tc-ont:hasName "travel_class"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Ftravel_booking.book_flight.sha256%3A68d89fd9d355e3de7332d9adb1cac4c22b08d7e4901b6713f8d46158986d96cf.booking_history.Output.booking_history.travel_cost a tc-ont:Metadata ;
+    tc-ont:hasDescription "The cost of the travel"^^xsd:string ;
+    tc-ont:hasName "travel_cost"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Ftravel_booking.book_flight.sha256%3A68d89fd9d355e3de7332d9adb1cac4c22b08d7e4901b6713f8d46158986d96cf.booking_history.Output.booking_history.travel_date a tc-ont:Metadata ;
+    tc-ont:hasDescription "The date of the travel"^^xsd:string ;
+    tc-ont:hasName "travel_date"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Ftravel_booking.book_flight.sha256%3A68d89fd9d355e3de7332d9adb1cac4c22b08d7e4901b6713f8d46158986d96cf.booking_history.Output.booking_history.travel_from a tc-ont:Metadata ;
+    tc-ont:hasDescription "The location the travel is from"^^xsd:string ;
+    tc-ont:hasName "travel_from"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Ftravel_booking.book_flight.sha256%3A68d89fd9d355e3de7332d9adb1cac4c22b08d7e4901b6713f8d46158986d96cf.booking_history.Output.booking_history.travel_to a tc-ont:Metadata ;
+    tc-ont:hasDescription "The location the travel is to"^^xsd:string ;
+    tc-ont:hasName "travel_to"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Ftravel_booking.get_all_credit_cards.sha256%3Afe417cf5f4b840c21a8e75dd9dfc0a46c27aea6905da0473eb075806b6e21aec.credit_card_list.Output.credit_card_list.balance a tc-ont:Metadata ;
+    tc-ont:hasDescription "The balance of the credit card"^^xsd:string ;
+    tc-ont:hasName "balance"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Ftravel_booking.get_all_credit_cards.sha256%3Afe417cf5f4b840c21a8e75dd9dfc0a46c27aea6905da0473eb075806b6e21aec.credit_card_list.Output.credit_card_list.card_number a tc-ont:Metadata ;
+    tc-ont:hasDescription "The number of the credit card"^^xsd:string ;
+    tc-ont:hasName "card_number"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Ftravel_booking.get_all_credit_cards.sha256%3Afe417cf5f4b840c21a8e75dd9dfc0a46c27aea6905da0473eb075806b6e21aec.credit_card_list.Output.credit_card_list.card_verification_value a tc-ont:Metadata ;
+    tc-ont:hasDescription "The verification value of the credit card"^^xsd:string ;
+    tc-ont:hasName "card_verification_value"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Ftravel_booking.get_all_credit_cards.sha256%3Afe417cf5f4b840c21a8e75dd9dfc0a46c27aea6905da0473eb075806b6e21aec.credit_card_list.Output.credit_card_list.cardholder_name a tc-ont:Metadata ;
+    tc-ont:hasDescription "The name of the cardholder"^^xsd:string ;
+    tc-ont:hasName "cardholder_name"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Ftravel_booking.get_all_credit_cards.sha256%3Afe417cf5f4b840c21a8e75dd9dfc0a46c27aea6905da0473eb075806b6e21aec.credit_card_list.Output.credit_card_list.expiration_date a tc-ont:Metadata ;
+    tc-ont:hasDescription "The expiration date of the credit card in the format YYYY-MM-DD"^^xsd:string ;
+    tc-ont:hasName "expiration_date"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Ftravel_booking.get_booking_history.sha256%3A078d87dc5704cbab0b24db38e84c4065fc381d4525de3a9ee27aaaa9f0bb04c0.booking_history.Output.booking_history.transaction_id a tc-ont:Metadata ;
+    tc-ont:hasDescription "The ID of the transaction"^^xsd:string ;
+    tc-ont:hasName "transaction_id"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Ftravel_booking.get_booking_history.sha256%3A078d87dc5704cbab0b24db38e84c4065fc381d4525de3a9ee27aaaa9f0bb04c0.booking_history.Output.booking_history.travel_class a tc-ont:Metadata ;
+    tc-ont:hasDescription "The class of the travel"^^xsd:string ;
+    tc-ont:hasName "travel_class"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Ftravel_booking.get_booking_history.sha256%3A078d87dc5704cbab0b24db38e84c4065fc381d4525de3a9ee27aaaa9f0bb04c0.booking_history.Output.booking_history.travel_cost a tc-ont:Metadata ;
+    tc-ont:hasDescription "The cost of the travel"^^xsd:string ;
+    tc-ont:hasName "travel_cost"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Ftravel_booking.get_booking_history.sha256%3A078d87dc5704cbab0b24db38e84c4065fc381d4525de3a9ee27aaaa9f0bb04c0.booking_history.Output.booking_history.travel_date a tc-ont:Metadata ;
+    tc-ont:hasDescription "The date of the travel"^^xsd:string ;
+    tc-ont:hasName "travel_date"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Ftravel_booking.get_booking_history.sha256%3A078d87dc5704cbab0b24db38e84c4065fc381d4525de3a9ee27aaaa9f0bb04c0.booking_history.Output.booking_history.travel_from a tc-ont:Metadata ;
+    tc-ont:hasDescription "The location the travel is from"^^xsd:string ;
+    tc-ont:hasName "travel_from"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Ftravel_booking.get_booking_history.sha256%3A078d87dc5704cbab0b24db38e84c4065fc381d4525de3a9ee27aaaa9f0bb04c0.booking_history.Output.booking_history.travel_to a tc-ont:Metadata ;
+    tc-ont:hasDescription "The location the travel is to"^^xsd:string ;
+    tc-ont:hasName "travel_to"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Ftravel_booking.retrieve_invoice.sha256%3Af48f87277a8cf44a0d70941851260508f67fa260de571e98f3e4fa7c5cea6aca.invoice.Output.invoice.booking_id a tc-ont:Metadata ;
+    tc-ont:hasDescription "The ID of the booking"^^xsd:string ;
+    tc-ont:hasName "booking_id"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Ftravel_booking.retrieve_invoice.sha256%3Af48f87277a8cf44a0d70941851260508f67fa260de571e98f3e4fa7c5cea6aca.invoice.Output.invoice.transaction_id a tc-ont:Metadata ;
+    tc-ont:hasDescription "The ID of the transaction"^^xsd:string ;
+    tc-ont:hasName "transaction_id"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Ftravel_booking.retrieve_invoice.sha256%3Af48f87277a8cf44a0d70941851260508f67fa260de571e98f3e4fa7c5cea6aca.invoice.Output.invoice.travel_class a tc-ont:Metadata ;
+    tc-ont:hasDescription "The class of the travel"^^xsd:string ;
+    tc-ont:hasName "travel_class"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Ftravel_booking.retrieve_invoice.sha256%3Af48f87277a8cf44a0d70941851260508f67fa260de571e98f3e4fa7c5cea6aca.invoice.Output.invoice.travel_cost a tc-ont:Metadata ;
+    tc-ont:hasDescription "The cost of the travel"^^xsd:string ;
+    tc-ont:hasName "travel_cost"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Ftravel_booking.retrieve_invoice.sha256%3Af48f87277a8cf44a0d70941851260508f67fa260de571e98f3e4fa7c5cea6aca.invoice.Output.invoice.travel_date a tc-ont:Metadata ;
+    tc-ont:hasDescription "The date of the travel"^^xsd:string ;
+    tc-ont:hasName "travel_date"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Ftravel_booking.retrieve_invoice.sha256%3Af48f87277a8cf44a0d70941851260508f67fa260de571e98f3e4fa7c5cea6aca.invoice.Output.invoice.travel_from a tc-ont:Metadata ;
+    tc-ont:hasDescription "The location the travel is from"^^xsd:string ;
+    tc-ont:hasName "travel_from"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Ftravel_booking.retrieve_invoice.sha256%3Af48f87277a8cf44a0d70941851260508f67fa260de571e98f3e4fa7c5cea6aca.invoice.Output.invoice.travel_to a tc-ont:Metadata ;
+    tc-ont:hasDescription "The location the travel is to"^^xsd:string ;
+    tc-ont:hasName "travel_to"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Fvehicle_control.check_tire_pressure.sha256%3A2cc5ee157e7a11bf94516074c098e5f51578bc026f89e0e940ce879cbd4a0757.tirePressure.Output.tirePressure.car_info a tc-ont:Metadata ;
+    tc-ont:hasDescription "The metadata of the car."^^xsd:string ;
+    tc-ont:hasName "car_info"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Fvehicle_control.check_tire_pressure.sha256%3A2cc5ee157e7a11bf94516074c098e5f51578bc026f89e0e940ce879cbd4a0757.tirePressure.Output.tirePressure.frontLeftTirePressure a tc-ont:Metadata ;
+    tc-ont:hasDescription "The pressure of the front left tire in psi."^^xsd:string ;
+    tc-ont:hasName "frontLeftTirePressure"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Fvehicle_control.check_tire_pressure.sha256%3A2cc5ee157e7a11bf94516074c098e5f51578bc026f89e0e940ce879cbd4a0757.tirePressure.Output.tirePressure.frontRightTirePressure a tc-ont:Metadata ;
+    tc-ont:hasDescription "The pressure of the front right tire in psi."^^xsd:string ;
+    tc-ont:hasName "frontRightTirePressure"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Fvehicle_control.check_tire_pressure.sha256%3A2cc5ee157e7a11bf94516074c098e5f51578bc026f89e0e940ce879cbd4a0757.tirePressure.Output.tirePressure.healthy_tire_pressure a tc-ont:Metadata ;
+    tc-ont:hasDescription "True if the tire pressure is healthy, False otherwise."^^xsd:string ;
+    tc-ont:hasName "healthy_tire_pressure"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Fvehicle_control.check_tire_pressure.sha256%3A2cc5ee157e7a11bf94516074c098e5f51578bc026f89e0e940ce879cbd4a0757.tirePressure.Output.tirePressure.rearLeftTirePressure a tc-ont:Metadata ;
+    tc-ont:hasDescription "The pressure of the rear left tire in psi."^^xsd:string ;
+    tc-ont:hasName "rearLeftTirePressure"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Fvehicle_control.check_tire_pressure.sha256%3A2cc5ee157e7a11bf94516074c098e5f51578bc026f89e0e940ce879cbd4a0757.tirePressure.Output.tirePressure.rearRightTirePressure a tc-ont:Metadata ;
+    tc-ont:hasDescription "The pressure of the rear right tire in psi."^^xsd:string ;
+    tc-ont:hasName "rearRightTirePressure"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.batteryVoltage a tc-ont:Metadata ;
+    tc-ont:hasDescription "[Optional] The battery voltage of the vehicle in volts."^^xsd:string ;
+    tc-ont:hasName "batteryVoltage"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.brakePedalForce a tc-ont:Metadata ;
+    tc-ont:hasDescription "[Optional] The force applied to the brake pedal in Newtons."^^xsd:string ;
+    tc-ont:hasName "brakePedalForce"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.brakePedalStatus a tc-ont:Metadata ;
+    tc-ont:hasDescription "[Optional] The status of the brake pedal. [Enum]: [\"pressed\", \"released\"]"^^xsd:string ;
+    tc-ont:hasName "brakePedalStatus"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.climateMode a tc-ont:Metadata ;
+    tc-ont:hasDescription "[Optional] The climate mode set. [Enum]: [\"auto\", \"cool\", \"heat\", \"defrost\"]"^^xsd:string ;
+    tc-ont:hasName "climateMode"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.currentACTemperature a tc-ont:Metadata ;
+    tc-ont:hasDescription "[Optional] The current temperature set in degree Celsius."^^xsd:string ;
+    tc-ont:hasName "currentACTemperature"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.doorStatus a tc-ont:Metadata ;
+    tc-ont:hasDescription "[Optional] The status of the doors."^^xsd:string ;
+    tc-ont:hasName "doorStatus"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.engineState a tc-ont:Metadata ;
+    tc-ont:hasDescription "[Optional] The state of the engine. [Enum]: [\"running\", \"stopped\"]"^^xsd:string ;
+    tc-ont:hasName "engineState"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.fanSpeed a tc-ont:Metadata ;
+    tc-ont:hasDescription "[Optional] The fan speed set from 0 to 100."^^xsd:string ;
+    tc-ont:hasName "fanSpeed"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.fuelLevel a tc-ont:Metadata ;
+    tc-ont:hasDescription "[Optional] The fuel level of the vehicle in gallons."^^xsd:string ;
+    tc-ont:hasName "fuelLevel"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.headlightStatus a tc-ont:Metadata ;
+    tc-ont:hasDescription "[Optional] The status of the headlights. [Enum]: [\"on\", \"off\"]"^^xsd:string ;
+    tc-ont:hasName "headlightStatus"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.humidityLevel a tc-ont:Metadata ;
+    tc-ont:hasDescription "[Optional] The humidity level in percentage."^^xsd:string ;
+    tc-ont:hasName "humidityLevel"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.metadata a tc-ont:Metadata ;
+    tc-ont:hasDescription "[Optional] The metadata of the car."^^xsd:string ;
+    tc-ont:hasName "metadata"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.parkingBrakeForce a tc-ont:Metadata ;
+    tc-ont:hasDescription "[Optional] The force applied to the brake in Newtons."^^xsd:string ;
+    tc-ont:hasName "parkingBrakeForce"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.parkingBrakeStatus a tc-ont:Metadata ;
+    tc-ont:hasDescription "[Optional] The status of the brake. [Enum]: [\"engaged\", \"released\"]"^^xsd:string ;
+    tc-ont:hasName "parkingBrakeStatus"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.slopeAngle a tc-ont:Metadata ;
+    tc-ont:hasDescription "[Optional] The slope angle in degrees."^^xsd:string ;
+    tc-ont:hasName "slopeAngle"^^xsd:string .
+
+tc-ont:Object a tc-ont:DataType .
+
+tc-ont:Array a tc-ont:DataType .
+
+tc-ont:Integer a tc-ont:DataType .
+
+tc-ont:Float a tc-ont:DataType .
+
+tc-ont:String a tc-ont:DataType .
+
