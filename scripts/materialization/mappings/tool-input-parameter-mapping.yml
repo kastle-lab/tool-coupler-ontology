@@ -6,22 +6,20 @@ metadata:
 root:
   type: ["tool-coupler-ont:Tool"]
   uri: "tool-coupler-r:tool"
-  varids: ["server_name", "tool_name"]
+  varids: ["server_name", "tool_name", "definition_id"]
   connections:
     - p: "tool-coupler-ont:hasParameter"
-      inv: "tool-coupler-ont:parameterOf"
       o:
         type: ["tool-coupler-ont:Parameter", "tool-coupler-ont:Input"]
         uri: "tool-coupler-r:input"
-        varids: ["server_name", "tool_name", "parameter_name", "schema_type"]
+        varids: ["server_name", "tool_name", "definition_id", "parameter_name", "schema_type"]
         connections:
           - p: "tool-coupler-ont:hasMetadata"
-            inv: "tool-coupler-ont:metadataOf"
             o:
               type: ["tool-coupler-ont:Metadata"]
-              uri: "tool-coupler-r:metadata"
+              uri: "tool-coupler-r:parameterMetadata"
               varids:
-                ["server_name", "tool_name", "parameter_name", "schema_type"]
+                ["server_name", "tool_name", "definition_id", "parameter_name", "schema_type"]
               connections:
                 - p: "tool-coupler-ont:hasName"
                   o:
@@ -34,7 +32,6 @@ root:
 
           # Requirement Status
           - p: "tool-coupler-ont:hasRequirementStatus"
-            inv: "tool-coupler-ont:requirementStatusOf"
             o:
               type: ["tool-coupler-ont:RequirementStatus"]
               uri: "tool-coupler-r:requirementStatus"
@@ -42,7 +39,6 @@ root:
 
           # Datatypes
           - p: "tool-coupler-ont:isOfDataType"
-            inv: "tool-coupler-ont:dataTypeOf"
             o:
               type: ["tool-coupler-ont:DataType"]
               uri: "tool-coupler-r:dataType"

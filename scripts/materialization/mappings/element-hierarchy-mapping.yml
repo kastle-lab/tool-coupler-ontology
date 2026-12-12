@@ -1,0 +1,64 @@
+metadata:
+  name: "Element Hierarchy Mapping"
+  source_ext: "csv"
+
+root:
+  type: ["tool-coupler-ont:Element"]
+  uri: "tool-coupler-r:element"
+  varids:
+    [
+      "server_name",
+      "tool_name",
+      "definition_id",
+      "parameter_name",
+      "schema_type",
+      "parent_element_path",
+    ]
+  connections:
+    - p: "tool-coupler-ont:containsElement"
+      o:
+        type: ["tool-coupler-ont:Element"]
+        uri: "tool-coupler-r:element"
+        varids:
+          [
+            "server_name",
+            "tool_name",
+            "definition_id",
+            "parameter_name",
+            "schema_type",
+            "element_path",
+          ]
+        connections:
+          # Datatypes
+          - p: "tool-coupler-ont:isOfDataType"
+            o:
+              type: ["tool-coupler-ont:DataType"]
+              uri: "tool-coupler-r:dataType"
+              varids: ["datatype"]
+
+          # Metadata
+          - p: "tool-coupler-ont:hasMetadata"
+            o:
+              type: ["tool-coupler-ont:Metadata"]
+              uri: "tool-coupler-r:elementMetadata"
+              varids:
+                [
+                  "server_name",
+                  "tool_name",
+                  "definition_id",
+                  "parameter_name",
+                  "schema_type",
+                  "element_path",
+                ]
+              connections:
+                # Description
+                - p: "tool-coupler-ont:hasDescription"
+                  o:
+                    datatype: "xsd:string"
+                    val_source: "element_element_description"
+
+                # Name
+                - p: "tool-coupler-ont:hasName"
+                  o:
+                    datatype: "xsd:string"
+                    val_source: "child_element_name"
