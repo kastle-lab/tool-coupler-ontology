@@ -1,7 +1,0 @@
-@prefix tool-coupler-ont: <https://kastle-lab.github.io/tool-coupler/lod/ontology/> .
-@prefix tool-coupler-r: <https://kastle-lab.github.io/tool-coupler/lod/resource/> .
-
-tool-coupler-r:requirementStatus.Optional a tool-coupler-ont:RequirementStatus .
-
-tool-coupler-r:requirementStatus.Required a tool-coupler-ont:RequirementStatus .
-
