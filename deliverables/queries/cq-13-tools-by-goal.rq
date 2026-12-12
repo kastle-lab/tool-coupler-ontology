@@ -1,0 +1,17 @@
+# CQ 13 - Which tools have a given goal?
+
+PREFIX tc-ont: <https://kastle-lab.github.io/tool-coupler/lod/ontology#>
+PREFIX tc-r: <https://kastle-lab.github.io/tool-coupler/lod/resource#>
+
+SELECT ?toolName ?serverName
+WHERE {
+  VALUES ?goal { tc-r:goal.Calculation }
+
+  ?tool tc-ont:hasGoal ?goal .
+  ?tool tc-ont:hasMetadata/tc-ont:hasName ?toolName .
+  OPTIONAL {
+    ?server tc-ont:hasTool ?tool ;
+            tc-ont:hasMetadata/tc-ont:hasName ?serverName .
+  }
+}
+ORDER BY ?toolName ?serverName

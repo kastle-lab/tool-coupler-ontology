@@ -1,0 +1,18 @@
+# CQ 12 - What is the goal of a given tool?
+
+PREFIX tc-ont: <https://kastle-lab.github.io/tool-coupler/lod/ontology#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+SELECT ?serverName ?toolName ?goal
+WHERE {
+  VALUES ?toolName { "CalculateTax"^^xsd:string }
+
+  ?tool tc-ont:hasMetadata/tc-ont:hasName ?toolName ;
+        tc-ont:hasGoal ?goalResource .
+  OPTIONAL {
+    ?server tc-ont:hasTool ?tool ;
+            tc-ont:hasMetadata/tc-ont:hasName ?serverName .
+  }
+  BIND(STRAFTER(STR(?goalResource), "#goal.") AS ?goal)
+}
+ORDER BY ?serverName ?toolName ?goal

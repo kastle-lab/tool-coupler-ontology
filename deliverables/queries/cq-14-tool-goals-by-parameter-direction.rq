@@ -1,0 +1,16 @@
+# CQ 14 - Which goals do tools have for each parameter direction?
+
+PREFIX tc-ont: <https://kastle-lab.github.io/tool-coupler/lod/ontology#>
+
+SELECT DISTINCT ?direction ?goal
+WHERE {
+  VALUES ?directionResource { tc-ont:Input tc-ont:Output tc-ont:Inout }
+
+  ?tool tc-ont:hasGoal ?goalResource ;
+        tc-ont:hasParameter ?parameter .
+  ?parameter a ?directionResource .
+
+  BIND(STRAFTER(STR(?directionResource), "#") AS ?direction)
+  BIND(STRAFTER(STR(?goalResource), "#goal.") AS ?goal)
+}
+ORDER BY ?direction ?goal

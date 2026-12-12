@@ -1,0 +1,16 @@
+# CQ 15 - Which goals do tools have for the given parameter datatypes?
+
+PREFIX tc-ont: <https://kastle-lab.github.io/tool-coupler/lod/ontology#>
+
+SELECT DISTINCT ?dataType ?goal
+WHERE {
+  VALUES ?dataTypeResource { tc-ont:Float tc-ont:String }
+
+  ?tool tc-ont:hasGoal ?goalResource ;
+        tc-ont:hasParameter ?parameter .
+  ?parameter tc-ont:isOfDataType ?dataTypeResource .
+
+  BIND(STRAFTER(STR(?dataTypeResource), "#") AS ?dataType)
+  BIND(STRAFTER(STR(?goalResource), "#goal.") AS ?goal)
+}
+ORDER BY ?dataType ?goal

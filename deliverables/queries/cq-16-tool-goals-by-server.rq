@@ -1,0 +1,15 @@
+# CQ 16 - What are all the tool goals on a given server?
+
+PREFIX tc-ont: <https://kastle-lab.github.io/tool-coupler/lod/ontology#>
+PREFIX tc-r: <https://kastle-lab.github.io/tool-coupler/lod/resource#>
+
+SELECT DISTINCT ?serverName ?goal
+WHERE {
+  VALUES ?server { tc-r:server.BFCL_v4_irrelevance }
+
+  ?server tc-ont:hasTool/tc-ont:hasGoal ?goalResource .
+  OPTIONAL { ?server tc-ont:hasMetadata/tc-ont:hasName ?name . }
+  BIND(COALESCE(STR(?name), STRAFTER(STR(?server), "#server.")) AS ?serverName)
+  BIND(STRAFTER(STR(?goalResource), "#goal.") AS ?goal)
+}
+ORDER BY ?goal
