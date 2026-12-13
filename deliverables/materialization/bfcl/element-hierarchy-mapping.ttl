@@ -1,0 +1,144 @@
+@prefix tc-ont: <https://kastle-lab.github.io/tool-coupler/lod/ontology#> .
+@prefix tc-r: <https://kastle-lab.github.io/tool-coupler/lod/resource#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+tc-r:element.BFCL_v4_live_irrelevance.get_headway.sha256%3A7b24f74037d2b0e98aec313becf4baee04f818edce96379b993fdd706b58cc3e.ego_info.Input.ego_info.position a tc-ont:Element ;
+    tc-ont:containsElement tc-r:element.BFCL_v4_live_irrelevance.get_headway.sha256%3A7b24f74037d2b0e98aec313becf4baee04f818edce96379b993fdd706b58cc3e.ego_info.Input.ego_info.position.lateral,
+        tc-r:element.BFCL_v4_live_irrelevance.get_headway.sha256%3A7b24f74037d2b0e98aec313becf4baee04f818edce96379b993fdd706b58cc3e.ego_info.Input.ego_info.position.longitudinal .
+
+tc-r:element.BFCL_v4_live_irrelevance.reminders_info.sha256%3A8dd776fe98ff415e16d1e26adad4e64ad89f83867e6a8e0da5eee96d7289d81c.response.Input.response.data a tc-ont:Element ;
+    tc-ont:containsElement tc-r:element.BFCL_v4_live_irrelevance.reminders_info.sha256%3A8dd776fe98ff415e16d1e26adad4e64ad89f83867e6a8e0da5eee96d7289d81c.response.Input.response.data.due_date,
+        tc-r:element.BFCL_v4_live_irrelevance.reminders_info.sha256%3A8dd776fe98ff415e16d1e26adad4e64ad89f83867e6a8e0da5eee96d7289d81c.response.Input.response.data.message,
+        tc-r:element.BFCL_v4_live_irrelevance.reminders_info.sha256%3A8dd776fe98ff415e16d1e26adad4e64ad89f83867e6a8e0da5eee96d7289d81c.response.Input.response.data.reminder_id .
+
+tc-r:element.BFCL_v4_live_multiple.get_headway.sha256%3A7b24f74037d2b0e98aec313becf4baee04f818edce96379b993fdd706b58cc3e.ego_info.Input.ego_info.position a tc-ont:Element ;
+    tc-ont:containsElement tc-r:element.BFCL_v4_live_multiple.get_headway.sha256%3A7b24f74037d2b0e98aec313becf4baee04f818edce96379b993fdd706b58cc3e.ego_info.Input.ego_info.position.lateral,
+        tc-r:element.BFCL_v4_live_multiple.get_headway.sha256%3A7b24f74037d2b0e98aec313becf4baee04f818edce96379b993fdd706b58cc3e.ego_info.Input.ego_info.position.longitudinal .
+
+tc-r:element.BFCL_v4_live_multiple.reminders_info.sha256%3A8dd776fe98ff415e16d1e26adad4e64ad89f83867e6a8e0da5eee96d7289d81c.response.Input.response.data a tc-ont:Element ;
+    tc-ont:containsElement tc-r:element.BFCL_v4_live_multiple.reminders_info.sha256%3A8dd776fe98ff415e16d1e26adad4e64ad89f83867e6a8e0da5eee96d7289d81c.response.Input.response.data.due_date,
+        tc-r:element.BFCL_v4_live_multiple.reminders_info.sha256%3A8dd776fe98ff415e16d1e26adad4e64ad89f83867e6a8e0da5eee96d7289d81c.response.Input.response.data.message,
+        tc-r:element.BFCL_v4_live_multiple.reminders_info.sha256%3A8dd776fe98ff415e16d1e26adad4e64ad89f83867e6a8e0da5eee96d7289d81c.response.Input.response.data.reminder_id .
+
+tc-r:element.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.doorStatus a tc-ont:Element ;
+    tc-ont:containsElement tc-r:element.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.doorStatus.driver,
+        tc-r:element.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.doorStatus.passenger,
+        tc-r:element.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.doorStatus.rear_left,
+        tc-r:element.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.doorStatus.rear_right .
+
+tc-r:element.BFCL_v4_live_irrelevance.get_headway.sha256%3A7b24f74037d2b0e98aec313becf4baee04f818edce96379b993fdd706b58cc3e.ego_info.Input.ego_info.position.lateral a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.BFCL_v4_live_irrelevance.get_headway.sha256%3A7b24f74037d2b0e98aec313becf4baee04f818edce96379b993fdd706b58cc3e.ego_info.Input.ego_info.position.lateral ;
+    tc-ont:isOfDataType tc-ont:Float .
+
+tc-r:element.BFCL_v4_live_irrelevance.get_headway.sha256%3A7b24f74037d2b0e98aec313becf4baee04f818edce96379b993fdd706b58cc3e.ego_info.Input.ego_info.position.longitudinal a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.BFCL_v4_live_irrelevance.get_headway.sha256%3A7b24f74037d2b0e98aec313becf4baee04f818edce96379b993fdd706b58cc3e.ego_info.Input.ego_info.position.longitudinal ;
+    tc-ont:isOfDataType tc-ont:Float .
+
+tc-r:element.BFCL_v4_live_irrelevance.reminders_info.sha256%3A8dd776fe98ff415e16d1e26adad4e64ad89f83867e6a8e0da5eee96d7289d81c.response.Input.response.data.due_date a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.BFCL_v4_live_irrelevance.reminders_info.sha256%3A8dd776fe98ff415e16d1e26adad4e64ad89f83867e6a8e0da5eee96d7289d81c.response.Input.response.data.due_date ;
+    tc-ont:isOfDataType tc-ont:String .
+
+tc-r:element.BFCL_v4_live_irrelevance.reminders_info.sha256%3A8dd776fe98ff415e16d1e26adad4e64ad89f83867e6a8e0da5eee96d7289d81c.response.Input.response.data.message a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.BFCL_v4_live_irrelevance.reminders_info.sha256%3A8dd776fe98ff415e16d1e26adad4e64ad89f83867e6a8e0da5eee96d7289d81c.response.Input.response.data.message ;
+    tc-ont:isOfDataType tc-ont:String .
+
+tc-r:element.BFCL_v4_live_irrelevance.reminders_info.sha256%3A8dd776fe98ff415e16d1e26adad4e64ad89f83867e6a8e0da5eee96d7289d81c.response.Input.response.data.reminder_id a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.BFCL_v4_live_irrelevance.reminders_info.sha256%3A8dd776fe98ff415e16d1e26adad4e64ad89f83867e6a8e0da5eee96d7289d81c.response.Input.response.data.reminder_id ;
+    tc-ont:isOfDataType tc-ont:String .
+
+tc-r:element.BFCL_v4_live_multiple.get_headway.sha256%3A7b24f74037d2b0e98aec313becf4baee04f818edce96379b993fdd706b58cc3e.ego_info.Input.ego_info.position.lateral a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.BFCL_v4_live_multiple.get_headway.sha256%3A7b24f74037d2b0e98aec313becf4baee04f818edce96379b993fdd706b58cc3e.ego_info.Input.ego_info.position.lateral ;
+    tc-ont:isOfDataType tc-ont:Float .
+
+tc-r:element.BFCL_v4_live_multiple.get_headway.sha256%3A7b24f74037d2b0e98aec313becf4baee04f818edce96379b993fdd706b58cc3e.ego_info.Input.ego_info.position.longitudinal a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.BFCL_v4_live_multiple.get_headway.sha256%3A7b24f74037d2b0e98aec313becf4baee04f818edce96379b993fdd706b58cc3e.ego_info.Input.ego_info.position.longitudinal ;
+    tc-ont:isOfDataType tc-ont:Float .
+
+tc-r:element.BFCL_v4_live_multiple.reminders_info.sha256%3A8dd776fe98ff415e16d1e26adad4e64ad89f83867e6a8e0da5eee96d7289d81c.response.Input.response.data.due_date a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.BFCL_v4_live_multiple.reminders_info.sha256%3A8dd776fe98ff415e16d1e26adad4e64ad89f83867e6a8e0da5eee96d7289d81c.response.Input.response.data.due_date ;
+    tc-ont:isOfDataType tc-ont:String .
+
+tc-r:element.BFCL_v4_live_multiple.reminders_info.sha256%3A8dd776fe98ff415e16d1e26adad4e64ad89f83867e6a8e0da5eee96d7289d81c.response.Input.response.data.message a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.BFCL_v4_live_multiple.reminders_info.sha256%3A8dd776fe98ff415e16d1e26adad4e64ad89f83867e6a8e0da5eee96d7289d81c.response.Input.response.data.message ;
+    tc-ont:isOfDataType tc-ont:String .
+
+tc-r:element.BFCL_v4_live_multiple.reminders_info.sha256%3A8dd776fe98ff415e16d1e26adad4e64ad89f83867e6a8e0da5eee96d7289d81c.response.Input.response.data.reminder_id a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.BFCL_v4_live_multiple.reminders_info.sha256%3A8dd776fe98ff415e16d1e26adad4e64ad89f83867e6a8e0da5eee96d7289d81c.response.Input.response.data.reminder_id ;
+    tc-ont:isOfDataType tc-ont:String .
+
+tc-r:element.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.doorStatus.driver a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.doorStatus.driver ;
+    tc-ont:isOfDataType tc-ont:String .
+
+tc-r:element.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.doorStatus.passenger a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.doorStatus.passenger ;
+    tc-ont:isOfDataType tc-ont:String .
+
+tc-r:element.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.doorStatus.rear_left a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.doorStatus.rear_left ;
+    tc-ont:isOfDataType tc-ont:String .
+
+tc-r:element.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.doorStatus.rear_right a tc-ont:Element ;
+    tc-ont:hasMetadata tc-r:elementMetadata.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.doorStatus.rear_right ;
+    tc-ont:isOfDataType tc-ont:String .
+
+tc-r:elementMetadata.BFCL_v4_live_irrelevance.get_headway.sha256%3A7b24f74037d2b0e98aec313becf4baee04f818edce96379b993fdd706b58cc3e.ego_info.Input.ego_info.position.lateral a tc-ont:Metadata ;
+    tc-ont:hasDescription "Lateral position of the ego vehicle in meters."^^xsd:string ;
+    tc-ont:hasName "lateral"^^xsd:string .
+
+tc-r:elementMetadata.BFCL_v4_live_irrelevance.get_headway.sha256%3A7b24f74037d2b0e98aec313becf4baee04f818edce96379b993fdd706b58cc3e.ego_info.Input.ego_info.position.longitudinal a tc-ont:Metadata ;
+    tc-ont:hasDescription "Longitudinal position of the ego vehicle in meters."^^xsd:string ;
+    tc-ont:hasName "longitudinal"^^xsd:string .
+
+tc-r:elementMetadata.BFCL_v4_live_irrelevance.reminders_info.sha256%3A8dd776fe98ff415e16d1e26adad4e64ad89f83867e6a8e0da5eee96d7289d81c.response.Input.response.data.due_date a tc-ont:Metadata ;
+    tc-ont:hasDescription "The due date for the reminder, in the format 'YYYY-MM-DD'."^^xsd:string ;
+    tc-ont:hasName "due_date"^^xsd:string .
+
+tc-r:elementMetadata.BFCL_v4_live_irrelevance.reminders_info.sha256%3A8dd776fe98ff415e16d1e26adad4e64ad89f83867e6a8e0da5eee96d7289d81c.response.Input.response.data.message a tc-ont:Metadata ;
+    tc-ont:hasDescription "The reminder message content."^^xsd:string ;
+    tc-ont:hasName "message"^^xsd:string .
+
+tc-r:elementMetadata.BFCL_v4_live_irrelevance.reminders_info.sha256%3A8dd776fe98ff415e16d1e26adad4e64ad89f83867e6a8e0da5eee96d7289d81c.response.Input.response.data.reminder_id a tc-ont:Metadata ;
+    tc-ont:hasDescription "The unique identifier of the reminder."^^xsd:string ;
+    tc-ont:hasName "reminder_id"^^xsd:string .
+
+tc-r:elementMetadata.BFCL_v4_live_multiple.get_headway.sha256%3A7b24f74037d2b0e98aec313becf4baee04f818edce96379b993fdd706b58cc3e.ego_info.Input.ego_info.position.lateral a tc-ont:Metadata ;
+    tc-ont:hasDescription "Lateral position of the ego vehicle in meters."^^xsd:string ;
+    tc-ont:hasName "lateral"^^xsd:string .
+
+tc-r:elementMetadata.BFCL_v4_live_multiple.get_headway.sha256%3A7b24f74037d2b0e98aec313becf4baee04f818edce96379b993fdd706b58cc3e.ego_info.Input.ego_info.position.longitudinal a tc-ont:Metadata ;
+    tc-ont:hasDescription "Longitudinal position of the ego vehicle in meters."^^xsd:string ;
+    tc-ont:hasName "longitudinal"^^xsd:string .
+
+tc-r:elementMetadata.BFCL_v4_live_multiple.reminders_info.sha256%3A8dd776fe98ff415e16d1e26adad4e64ad89f83867e6a8e0da5eee96d7289d81c.response.Input.response.data.due_date a tc-ont:Metadata ;
+    tc-ont:hasDescription "The due date for the reminder, in the format 'YYYY-MM-DD'."^^xsd:string ;
+    tc-ont:hasName "due_date"^^xsd:string .
+
+tc-r:elementMetadata.BFCL_v4_live_multiple.reminders_info.sha256%3A8dd776fe98ff415e16d1e26adad4e64ad89f83867e6a8e0da5eee96d7289d81c.response.Input.response.data.message a tc-ont:Metadata ;
+    tc-ont:hasDescription "The reminder message content."^^xsd:string ;
+    tc-ont:hasName "message"^^xsd:string .
+
+tc-r:elementMetadata.BFCL_v4_live_multiple.reminders_info.sha256%3A8dd776fe98ff415e16d1e26adad4e64ad89f83867e6a8e0da5eee96d7289d81c.response.Input.response.data.reminder_id a tc-ont:Metadata ;
+    tc-ont:hasDescription "The unique identifier of the reminder."^^xsd:string ;
+    tc-ont:hasName "reminder_id"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.doorStatus.driver a tc-ont:Metadata ;
+    tc-ont:hasDescription "The status of the driver door. [Enum]: [\"locked\", \"unlocked\"]"^^xsd:string ;
+    tc-ont:hasName "driver"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.doorStatus.passenger a tc-ont:Metadata ;
+    tc-ont:hasDescription "The status of the passenger door. [Enum]: [\"locked\", \"unlocked\"]"^^xsd:string ;
+    tc-ont:hasName "passenger"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.doorStatus.rear_left a tc-ont:Metadata ;
+    tc-ont:hasDescription "The status of the rear left door. [Enum]: [\"locked\", \"unlocked\"]"^^xsd:string ;
+    tc-ont:hasName "rear_left"^^xsd:string .
+
+tc-r:elementMetadata.multi_turn_func_doc%2Fvehicle_control.displayCarStatus.sha256%3Ab8cf685c76f4aed55b71ff754e7b93a992d5e94e8446f446494b917dfc3a32fb.status.Output.status.doorStatus.rear_right a tc-ont:Metadata ;
+    tc-ont:hasDescription "The status of the rear right door. [Enum]: [\"locked\", \"unlocked\"]"^^xsd:string ;
+    tc-ont:hasName "rear_right"^^xsd:string .
+
+tc-ont:Float a tc-ont:DataType .
+
+tc-ont:String a tc-ont:DataType .
+

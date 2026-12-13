@@ -1,0 +1,23 @@
+metadata:
+  name: "Tool Metadata Mapping"
+  source_ext: "csv"
+
+root:
+  type: ["tool-coupler-ont:Tool"]
+  uri: "tool-coupler-r:tool"
+  varids: ["server_name", "tool_name", "definition_id"]
+  connections:
+    - p: "tool-coupler-ont:hasMetadata"
+      o:
+        type: ["tool-coupler-ont:Metadata"]
+        uri: "tool-coupler-r:toolMetadata"
+        varids: ["server_name", "tool_name", "definition_id"]
+        connections:
+          - p: "tool-coupler-ont:hasName"
+            o:
+              datatype: "xsd:string"
+              val_source: "tool_name"
+          - p: "tool-coupler-ont:hasDescription"
+            o:
+              datatype: "xsd:string"
+              val_source: "tool_description"

@@ -1,0 +1,25 @@
+metadata:
+  name: "Server Metadata Mapping"
+  source_ext: "csv"
+
+root:
+  type: ["tool-coupler-ont:Server"]
+  uri: "tool-coupler-r:server"
+  varids: ["server_name"]
+  connections:
+    # Server metadata
+    - p: "tool-coupler-ont:hasMetadata"
+      o:
+        type: ["tool-coupler-ont:Metadata"]
+        uri: "tool-coupler-r:serverMetadata"
+        varids: ["server_name"]
+        connections:
+          - p: "tool-coupler-ont:hasName"
+            o:
+              datatype: "xsd:string"
+              val_source: "server_name"
+          - p: "tool-coupler-ont:hasDescription"
+            o:
+              datatype: "xsd:string"
+              val_source: "server_description"
+
