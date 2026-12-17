@@ -50,11 +50,11 @@ The ontology is organized around several core patterns:
 
 ## Validation Status
 
+
 <p>
-  <a href="http://oops.linkeddata.es">
-    <img src="http://oops.linkeddata.es/resource/image/oops_important.png"
-      alt="free pitfalls were found" height="69.6" width="100" />
-  </a>
+<a href="http://oops.linkeddata.es">
+<img src="http://oops.linkeddata.es/resource/image/oops_important.png"
+alt="Important pitfalls were found" height="69.6" width="100" /></a>
 </p>
 
 The ontology has been checked with OOPS and detected no critical pitfalls.
